@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Portfolio för mrBeast - information som datakunskaper och utbildningar.">
+        <meta name="description" content="Detaljerad översikt och systemarkitektur för Mr Beasts utvecklingsprojekt inom nätverkssäkerhet, spelmodifiering i java och automatiserad testning.">
+        <title>Mr. Beast - Projekt</title>
+        <link rel="stylesheet" href="css/stylesheet.css">
+        <script src="javaScript/script.js" defer></script>
+    </head>
+    <body>
+        <!--bild som header(?), css.-->
+        <header class="banner">
+            <h1>Mr Beast Portfolio</h1>
+            <img class="banner__image" src="../photos/header.png" height="250" alt="">
+        </header>
+
+        <!--navigations fält för att ta sig till olika sidor.-->
+        <nav aria-label="Huvudmeny">
+            <ul>
+                <li><a href="../index.html">startsida</a></li>
+                <li><a href="aboutMe.html">Om mig</a>  </li>
+                <li><a href="education.html">Utbildning</a></li>
+                <li><a href="competencies.html">Kompetenser</a></li>
+                <li><a href="projects.html">Mina projekt</a></li>
+                <li><a href="contact.html">Kontaktuppgifter</a></li>
+            </ul>
+        </nav>
+
+        <!--huvudinnehåll-->
+        <main>
+            <article id="projects">
+                <h2>Projekt</h2>
+                <!--självhostad nätverksövervakning-->
+                <section>
+                    <header>
+                        <h3>Självhostad nätverksövervakning</h3>
+                        <h4>Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP</h4>
+                    </header>
+
+                    <h3>översikt</h3>
+                        <p>En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
+                            Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
+                    <h3>Akritektur & implementation</h3>
+                        <ul>
+                            <li><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
+                            <li><strong>Krpyterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
+                                utan att öppna portar i brandväggen mot det publika internet.</li>
+                            <li><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
+                        </ul>
+
+                    <h3>Tekniska utmaningar & Resultat</h3>
+                        <p>Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. 
+                            Problemet löstes genom att konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans nätverksstack, vilket resulterade i minimal latens och noll exponerade portar.</p>
+                </section>
+
+                <!--Klientsidig spelmodifiering-->
+                <section>
+                    <header>
+                        <h3>Klientsidig spelmodifiering</h3>
+                        <h4>Roll: Mjukvaruutvecklare | Tech Stack: Java, Fabric API, Mixins, Gradle, Git</h4>
+                    </header>
+
+                    <h3>översikt</h3>
+                        <p>En modifikation för en Java-baserad spelmotor som utökar befintliga datakomponenter, anpassar användargränssnittet och optimerar klientens renderingsflöde. 
+                            Projektet modifierar spelets exekvering under körning utan att ändra den ursprungliga källkoden.</p>
+                    <h3>Akritektur & implementation</h3>
+                        <ul>
+                            <li><strong>Bytecode-injektion:</strong> Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop.</li>
+                            <li><strong>Designmönster:</strong> Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt.</li>
+                            <li><strong>Datakomponenter:</strong> Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering.</li>
+                        </ul>
+
+                    <h3>Tekniska utmaningar & Resultat</h3>
+                        <p>Klientsidiga modifikationer riskerar att skapa flaskhalsar i huvudtråden och sänka bildfrekvensen (FPS). 
+                            Genom att avlasta tunga beräkningar till asynkrona trådar och cacha frekvent lästa datastrukturer bibehölls stabil frametime även i beräkningstunga scenarier.</p>
+                </section>
+
+                                <!--Automatiserat testramverk-->
+                <section>
+                    <header>
+                        <h3>Automatiserat testramverk</h3>
+                        <h4>Roll: QA-ingenjör & Testautomatiserare | Tech Stack: C#, Playwright, xUnit, GitHub Actions</h4>
+                    </header>
+
+                    <h3>översikt</h3>
+                        <p>Ett skalbart ramverk för automatiserad end-to-end-testning (E2E) och API-verifiering av responsiva webbapplikationer. 
+                            Testsviten säkerställer att kritiska användarflöden och layouter fungerar konsekvent över olika webbläsarmotorer och skärmupplösningar.</p>
+                    <h3>Akritektur & implementation</h3>
+                        <ul>
+                            <li><strong>Page Object Model:</strong> Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen.</li>
+                            <li><strong>Cross-viewport-testing:</strong> Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation.</li>
+                            <li><strong>CI/CD-integration:</strong> Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar.</li>
+                        </ul>
+
+                    <h3>Tekniska utmaningar & Resultat</h3>
+                        <p>Asynkrona nätverksanrop i moderna webbappar orsakade initialt instabila tester (flaky tests). 
+                            Genom att ersätta statiska fördröjningar med händelsedrivna väntemekanismer och nätverksintercepting uppnåddes en deterministisk exekvering med hög tillförlitlighet.</p>
+                </section>
+            </article>
+        </main>
+
+        <!--fotnot, länk till "contact", samt mail och länkar som github, linkedin m.m.-->
+        <footer>
+             <article>
+                <h2>Tack för att du besöker min portfolio!</h2>
+                <ul>
+                    <li><a href="mailto:sample@example.com">Kontakta mig</a></li>
+                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
+            </article>
+        </footer>
+    </body>
+</html>

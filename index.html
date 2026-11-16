@@ -1,1 +1,69 @@
 <!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Portfolio för mrBeast - information som datakunskaper och utbildningar.">
+        <title>Mr. Beast - Startsida</title>
+        <link rel="stylesheet" href="css/stylesheet.css">
+        <script src="javaScript/script.js" defer></script>
+    </head>
+    <body>
+        <!--bild som header(?), css.-->
+        <header class="banner">
+            <h1>Mr Beast Portfolio</h1>
+            <img class="banner__image" src="photos/header.png" height="250" alt="">
+        </header>
+
+        <!--navigations fält för att ta sig till olika sidor.-->
+        <nav aria-label="Huvudmeny">
+            <ul>
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="pages/aboutMe.html">Om mig</a> </li>
+                <li><a href="pages/education.html">Utbildning</a></li>
+                <li><a href="pages/experience.html">Erfarenheter</a></li>
+                <li><a href="pages/projects.html">Mina projekt</a></li>
+                <li><a href="pages/contact.html">Kontaktuppgifter</a></li>
+            </ul>
+        </nav>
+
+        <!--huvudinnehåll-->
+        <main>
+            <aside class="portrait">
+                <img src="photos/portrait.jpg" alt="porträtt på mr beast">
+            </aside>
+            
+            <!--senaste projekt-->
+            <section class="recentProject" data-js-target="project-showcase">
+                <header>
+                    <h2>Senaste Projekt</h2>
+                </header>
+                    <h3>Container- och logistik system</h3>
+                    <p>Webbaserat spårningssystem för realtidsstatus och lagerplatser av godscontainrar. Byggt med fokus på normaliserad datamodellering, strikt JSON-validering och ett REST-API i Python och SQL.</p>
+            </section>
+
+            <!--senaste utbildning-->
+            <section class="recentEducation" data-js-target="education-showcase">
+                <header>
+                    <h2>Senaste Utbildning</h2>
+                </header>
+                    <h3>Tillämpad algoritmik och datastrukturer</h3>
+                    <h4>Fristående Högskolekurs | 2026</h4>
+                    <p>Intensivkurs i algoritmanalys, tidskomplexitet och effektiv minneshantering. Behandlar grafteori, sökträd, sorteringsalgoritmer och optimering av prestandakritiska system i C# och Python.</p>
+            </section>
+        </main>
+
+        <!--fotnot, länk till "contact", samt mail och länkar som github, linkedin m.m.-->
+        <footer>
+            <article>
+                <h2>Tack för att du besöker min portfolio!</h2>
+                <ul>
+                    <li><a href="mailto:sample@example.com">Kontakta mig</a></li>
+                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
+            </article>
+        </footer>
+    </body>
+</html>

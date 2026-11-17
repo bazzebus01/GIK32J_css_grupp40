@@ -35,11 +35,26 @@
             
             <!--senaste projekt-->
             <section class="recentProject" data-js-target="project-showcase">
-                <header>
-                    <h2>Senaste Projekt</h2>
-                </header>
-                    <h3>Container- och logistik system</h3>
-                    <p>Webbaserat spårningssystem för realtidsstatus och lagerplatser av godscontainrar. Byggt med fokus på normaliserad datamodellering, strikt JSON-validering och ett REST-API i Python och SQL.</p>
+                    <header>
+                        <h2>Senaste projektet</h2>
+                    </header>
+                    <h3>Självhostad nätverksövervakning</h3>
+                        <h4>Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP</h4>
+
+                    <h3>översikt</h3>
+                        <p>En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
+                            Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
+                    <h3>Akritektur & implementation</h3>
+                        <ul>
+                            <li><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
+                            <li><strong>Krpyterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
+                                utan att öppna portar i brandväggen mot det publika internet.</li>
+                            <li><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
+                        </ul>
+
+                    <h3>Tekniska utmaningar & Resultat</h3>
+                        <p>Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. 
+                            Problemet löstes genom att konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans nätverksstack, vilket resulterade i minimal latens och noll exponerade portar.</p>
             </section>
 
             <!--senaste utbildning-->
@@ -47,9 +62,13 @@
                 <header>
                     <h2>Senaste Utbildning</h2>
                 </header>
-                    <h3>Tillämpad algoritmik och datastrukturer</h3>
-                    <h4>Fristående Högskolekurs | 2026</h4>
-                    <p>Intensivkurs i algoritmanalys, tidskomplexitet och effektiv minneshantering. Behandlar grafteori, sökträd, sorteringsalgoritmer och optimering av prestandakritiska system i C# och Python.</p>
+                <h3>Civilingenjör i datateknik (Master of Science in Computer Science)</h3>
+                    <h4>Kungliga Tekniska Högskolan (KTH) | 2015 – 2020</h4>
+                    <ul>
+                        <li><b>Inriktning:</b> Distribuerade system och mjukvaruarkitektur.</li>
+                        <li><b>Översikt:</b> Femårig akademisk utbildning med fokus på storskalig systemutveckling, algoritmteori, operativsystem och nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med praktisk konstruktion av feltoleranta och högpresterande mjukvarusystem.</li>
+                        <li><b>Examensarbete:</b> Konsensusalgoritmer och latensoptimering i distribuerade nyckel-värde-databaser – en jämförande studie mellan Raft och Paxos under simulerade nätverkspartitioneringar.</li>
+                    </ul>            
             </section>
         </main>
 

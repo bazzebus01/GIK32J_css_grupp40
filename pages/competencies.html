@@ -3,37 +3,76 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Portfolio för mrBeast - information som datakunskaper och utbildningar.">
-        <title>Mr. Beast - Erfarenheter</title>
-        <link rel="stylesheet" href="css/stylesheet.css">
-        <script src="javaScript/script.js" defer></script>
+        <meta name="description" content="Kompetenser och färdigheter för Mr Beast exempelvis programmering, webbutveckling, databashantering och projektledning.">
+        <title>Mr. Beast - Kompetenser</title>
+        <link rel="stylesheet" href="../css/stylesheet.css">
+        <script src="../javaScript/script.js" defer></script>
     </head>
     <body>
         <!--bild som header(?), css.-->
-        <header>
-
+        <header class="banner">
+            <h1>Mr Beast Portfolio</h1>
+            <img class="banner__image" src="../photos/header.png" height="250" alt="">
         </header>
 
         <!--navigations fält för att ta sig till olika sidor.-->
-        <nav>
+        <nav aria-label="Huvudmeny">
             <ul>
-                <li><a href="../index.html">startsida</a></li>
+                <li><a href="../index.html">Startsida</a></li>
                 <li><a href="aboutMe.html">Om mig</a>  </li>
                 <li><a href="education.html">Utbildning</a></li>
                 <li><a href="competencies.html">Kompetenser</a></li>
                 <li><a href="projects.html">Mina projekt</a></li>
-                <li><a href="contact.html">Kontaktuppgifter</a></li>
+                <li><a href="contact.html">Kontakta mig</a></li>
             </ul>
         </nav>
 
         <!--huvudinnehåll-->
         <main>
-
+            <section>
+                <h2>Kompetenser</h2>
+                <p>Här kan du läsa om mina kompetenser och färdigheter.</p>
+                <table class="competencies__table">
+                    <caption>Kompetenser och färdigheter</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Kompetens</th>
+                            <th scope="col">Beskrivning</th>                           
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Programmering</td>
+                            <td>Jag har erfarenhet av flera programmeringsspråk, inklusive Python, C# och JavaScript.</td>
+                        </tr>
+                        <tr>
+                            <td>Webbutveckling</td>
+                            <td>Jag kan skapa responsiva webbplatser med HTML, CSS och JavaScript.</td>
+                        </tr>
+                        <tr>
+                            <td>Databashantering</td>
+                            <td>Jag har kunskap om SQL och databashanteringssystem som MySQL.</td>
+                        </tr>
+                        <tr>
+                            <td>Projektledning</td>
+                            <td>Jag har erfarenhet av att leda projekt och samarbeta i team för att uppnå mål och använda exempelvis github projects för att strukturera projekt.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
         </main>
 
         <!--fotnot, länk till "contact", samt mail och länkar som github, linkedin m.m.-->
         <footer>
-
+            <article>
+                <h2>Tack för att du besöker min portfolio!</h2>
+                <ul>
+                    <li><a href="contact.html">Kontakta mig</a></li>
+                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
+            </article>
         </footer>
     </body>
 </html>

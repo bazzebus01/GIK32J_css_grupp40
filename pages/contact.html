@@ -3,37 +3,62 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Portfolio för mrBeast - information som datakunskaper och utbildningar.">
+        <meta name="description" content="Kontakta Mr Beast för frågor om systemutveckling, konsultuppdrag eller tekniska samarbeten. Skicka ett meddelande via formuläret.">
         <title>Mr. Beast - Kontaktuppgifter</title>
-        <link rel="stylesheet" href="css/stylesheet.css">
-        <script src="javaScript/script.js" defer></script>
+        <link rel="stylesheet" href="../css/stylesheet.css">
+        <script src="../javaScript/script.js" defer></script>
     </head>
     <body>
         <!--bild som header(?), css.-->
-        <header>
-
+        <header class="banner">
+            <h1>Mr Beast Portfolio</h1>
+            <img class="banner__image" src="../photos/header.png" height="250" alt="">
         </header>
 
         <!--navigations fält för att ta sig till olika sidor.-->
-        <nav>
+        <nav aria-label="Huvudmeny">
             <ul>
-                <li><a href="../index.html">startsida</a></li>
+                <li><a href="../index.html">Startsida</a></li>
                 <li><a href="aboutMe.html">Om mig</a>  </li>
                 <li><a href="education.html">Utbildning</a></li>
                 <li><a href="competencies.html">Kompetenser</a></li>
                 <li><a href="projects.html">Mina projekt</a></li>
-                <li><a href="contact.html">Kontaktuppgifter</a></li>
+                <li><a href="contact.html">Kontakta mig</a></li>
             </ul>
         </nav>
 
         <!--huvudinnehåll-->
         <main>
+            <h2>Maila mig!</h2>
 
+            <form action="pris.php" method="post" id="contact">
+            <!-- namn -->
+                <label for="namn">Ditt namn</label><br>
+                <input type="text" id="namn" name="namn" required><br><br>
+
+                <!-- E-post adress -->
+                <label for="epost">E-postadress</label><br>
+                <input type="email" id="epost" name="epost" required><br><br>
+
+                <!-- Meddelande för mail-->
+                <label for="meddelande">Meddelande</label><br>
+                <textarea id="meddelande" name="meddelande" rows="4" cols="40"></textarea><br><br>
+
+                <button type="submit">Skicka meddelande</button>
+            </form>
         </main>
 
         <!--fotnot, länk till "contact", samt mail och länkar som github, linkedin m.m.-->
         <footer>
-
+            <article>
+                <h2>Tack för att du besöker min portfolio!</h2>
+                <ul>
+                    <li><a href="#contact">Kontakta mig</a></li>
+                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
+            </article>
         </footer>
     </body>
 </html>

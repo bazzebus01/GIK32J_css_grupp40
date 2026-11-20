@@ -31,18 +31,18 @@
         <main>
             <h2>Maila mig!</h2>
 
-            <form action="pris.php" method="post" id="contact">
+            <form action="../php/messages.php" method="post" id="contact">
             <!-- namn -->
-                <label for="namn">Ditt namn</label><br>
-                <input type="text" id="namn" name="namn" required><br><br>
+                <label for="name">Ditt namn</label><br>
+                <input type="text" id="name" name="name" required><br><br>
 
                 <!-- E-post adress -->
                 <label for="epost">E-postadress</label><br>
                 <input type="email" id="epost" name="epost" required><br><br>
 
                 <!-- Meddelande för mail-->
-                <label for="meddelande">Meddelande</label><br>
-                <textarea id="meddelande" name="meddelande" rows="4" cols="40"></textarea><br><br>
+                <label for="message">Meddelande</label><br>
+                <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
 
                 <button type="submit">Skicka meddelande</button>
             </form>

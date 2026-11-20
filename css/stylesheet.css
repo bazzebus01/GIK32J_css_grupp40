@@ -1,10 +1,9 @@
 body{
-    background-color: darkslategray;
-    
+    background-color: rgb(34, 57, 111);
+    color: rgb(252, 241, 208);
 }
 
 a{
-    color: black;
     text-decoration: none;
     cursor:pointer;
 }
@@ -15,24 +14,31 @@ nav ul{
 
 nav li{
     margin: 5px;
+    color: rgb(252, 241, 208);
+    padding: 10px;
+}
+nav li a {
+    color: rgb(252, 241, 208);
 }
 
 nav li a:hover {
-    background-color: rgb(0,0,0,0.15);
+    background-color: rgb(252, 241, 208);
+    color: black;
+    padding: 10px;
 }
 
 .recentProject{
-    background-color: darkgray;
+    background-color:rgb(0, 90, 156);
     padding: 25px;
 }
 
 .recentEducation{
-    background-color:rgb(143, 143, 143);
+    background-color:rgb(0, 90, 156);
     padding: 25px;
 }
 
 .projects{
-    background-color: darkgray;
+    background-color: rgb(13, 28, 66);
 
     padding-bottom: 25px;
     padding-top: 25px;
@@ -42,5 +48,44 @@ nav li a:hover {
 }
 
 .projects__uneven{
-    background-color: rgb(0,0,0,0.15);
+    background-color: rgb(1, 7, 54);
+}
+
+#educations{
+    background-color: rgb(13, 28, 66);
+
+    padding-bottom: 25px;
+    padding-top: 25px;
+
+    padding-left: 10px;
+}
+
+.education section{
+    background-color: rgb(1, 7, 54);
+    padding-block-start: 10px;
+}
+
+footer{
+    background-color: rgb(252, 241, 208);
+    color: black;
+    text-align: center;
+    text-decoration: none;
+}
+
+footer ul{
+    list-style: none;
+}
+
+footer li {
+    padding: 5px;
+}
+
+footer li a{
+    color: black;
+
+}
+
+footer li a:hover{
+    padding: 10px;
+    background-color: rgb(13, 28, 66, 0.5);
 }

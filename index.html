@@ -44,10 +44,10 @@
                     <h3>översikt</h3>
                         <p>En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
                             Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
-                    <h3>Akritektur & implementation</h3>
+                    <h3>Arkitektur & implementation</h3>
                         <ul>
                             <li><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
-                            <li><strong>Krpyterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
+                            <li><strong>Krypterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
                                 utan att öppna portar i brandväggen mot det publika internet.</li>
                             <li><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
                         </ul>
@@ -72,7 +72,7 @@
             </section>
         </main>
 
-        <!--fotnot, länk till "contact", samt mail och länkar som github, linkedin m.m.-->
+        <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
         <footer>
             <article>
                 <h2>Tack för att du besöker min portfolio!</h2>

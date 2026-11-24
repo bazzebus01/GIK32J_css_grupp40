@@ -4,70 +4,70 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Utforska Mr Beasts akademiska bakgrund och certifieringar: civilingenjörsexamen i datateknik från KTH, utbytesstudier i kryptografi och molnarkitektur.">
-        <title>Mr. Beast - Utbildning</title>
-        <link rel="stylesheet" href="../css/stylesheet.css">
-        <script src="../javaScript/script.js" defer></script>
+        <title>Mr Beast - Utbildning</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/script.js" defer></script>
     </head>
     <body>
         <!--bild som header(?), css.-->
-        <header class="banner" id="_banner">
-            <h1>Mr Beast Portfolio</h1>
-            <img class="banner__image" src="../photos/header.png" height="250" alt="">
+        <header class="banner">
+            <h1 class="banner__title">Mr Beast Portfolio</h1>
+            <img class="banner__image" src="../photos/header.png" height="250" width="1200" alt="">
+            
+            <!--navigations fält för att ta sig till olika sidor.-->
+            <nav class="nav" aria-label="Huvudmeny">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="../index.html">Startsida</a></li>
+                    <li class="nav__item"><a class="nav__link" href="about-me.html">Om mig</a></li>
+                    <li class="nav__item"><a class="nav__link nav__link--active" href="education.html" aria-current="page">Utbildning</a></li>
+                    <li class="nav__item"><a class="nav__link" href="competencies.html">Kompetenser</a></li>
+                    <li class="nav__item"><a class="nav__link" href="projects.html">Mina projekt</a></li>
+                    <li class="nav__item"><a class="nav__link" href="contact.html">Kontakta mig</a></li>
+                </ul>
+            </nav>
         </header>
 
-        <!--navigations fält för att ta sig till olika sidor.-->
-        <nav aria-label="Huvudmeny">
-            <ul>
-                <li><a href="../index.html">Startsida</a></li>
-                <li><a href="aboutMe.html">Om mig</a>  </li>
-                <li><a href="education.html">Utbildning</a></li>
-                <li><a href="competencies.html">Kompetenser</a></li>
-                <li><a href="projects.html">Mina projekt</a></li>
-                <li><a href="contact.html">Kontakta mig</a></li>
-            </ul>
-        </nav>
-
         <!--huvudinnehåll-->
-        <main>
-            <ol id="educations">
-                <li>
+        <main class="main">
+            <ol class="education" aria-label="Utbildningar och certifieringar">
+                <li class="education__item">
                     <section>
-                        <h2>Civilingenjör i datateknik (Master of Science in Computer Science)</h2>
-                        <h3>Kungliga Tekniska Högskolan (KTH) | 2015 – 2020</h3>
-                        <ul>
-                            <li><b>Inriktning:</b> Distribuerade system och mjukvaruarkitektur.</li>
-                            <li><b>Översikt:</b> Femårig akademisk utbildning med fokus på storskalig systemutveckling, algoritmteori, operativsystem och nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med praktisk konstruktion av feltoleranta och högpresterande mjukvarusystem.</li>
-                            <li><b>Examensarbete:</b> Konsensusalgoritmer och latensoptimering i distribuerade nyckel-värde-databaser – en jämförande studie mellan Raft och Paxos under simulerade nätverkspartitioneringar.</li>
+                        <h2 class="education__title">Civilingenjör i datateknik (Master of Science in Computer Science)</h2>
+                        <p class="education__institution">Kungliga Tekniska Högskolan (KTH) | 2015 – 2020</p>
+                        <ul class="education__details">
+                            <li class="education__detail"><strong>Inriktning:</strong> Distribuerade system och mjukvaruarkitektur.</li>
+                            <li class="education__detail"><strong>Översikt:</strong> Femårig akademisk utbildning med fokus på storskalig systemutveckling, algoritmteori, operativsystem och nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med praktisk konstruktion av feltoleranta och högpresterande mjukvarusystem.</li>
+                            <li class="education__detail"><strong>Examensarbete:</strong> Konsensusalgoritmer och latensoptimering i distribuerade nyckel-värde-databaser – en jämförande studie mellan Raft och Paxos under simulerade nätverkspartitioneringar.</li>
                         </ul>
                     </section>
                 </li>
-                <li>
+                <li class="education__item">
                     <section>
-                        <h2>Utbytestermin: Datorsäkerhet och kryptografi</h2>
-                        <h3>ETH Zürich (Eidgenössische Technische Hochschule) | Höstterminen 2018</h3>
-                        <ul>
-                            <li><b>Inriktning:</b> Informationssäkerhet och tillämpad kryptografi.</li>
-                            <li><b>Översikt:</b> Avancerade kurser på masternivå i säker protokollkonstruktion, sårbarhetsanalys i binärkod samt asymmetrisk kryptering. Inkluderade praktiska laborationer i formell verifiering av säkerhetsprotokoll och mitigeringsstrategier mot sidokanalattacker.</li>
+                        <h2 class="education__title">Utbytestermin: Datorsäkerhet och kryptografi</h2>
+                        <p class="education__institution">ETH Zürich (Eidgenössische Technische Hochschule) | Höstterminen 2018</p>
+                        <ul class="education__details">
+                            <li class="education__detail"><strong>Inriktning:</strong> Informationssäkerhet och tillämpad kryptografi.</li>
+                            <li class="education__detail"><strong>Översikt:</strong> Avancerade kurser på masternivå i säker protokollkonstruktion, sårbarhetsanalys i binärkod samt asymmetrisk kryptering. Inkluderade praktiska laborationer i formell verifiering av säkerhetsprotokoll och mitigeringsstrategier mot sidokanalattacker.</li>
                         </ul>
                     </section>
                 </li>
-                <li>
+                <li class="education__item">
                     <section>
-                        <h2>AWS Certified Solutions Architect – Associate</h2>
-                        <h3>Amazon Web Services | Certifierad 2022</h3>
-                        <ul>
-                            <li><b>Inriktning:</b> Molnarkitektur och infrastruktur som kod (IaC).</li>
-                            <li><b>Översikt:</b> Branschcertifiering som validerar förmågan att designa, driftsätta och skala säkra och kostnadseffektiva applikationer i molnmiljö. Omfattar IAM-behörighetsmodeller, VPC-nätverkstopologi, containerorkestrering samt automatiserad disaster recovery.</li>
+                        <h2 class="education__title">AWS Certified Solutions Architect – Associate</h2>
+                        <p class="education__institution">Amazon Web Services | Certifierad 2022</p>
+                        <ul class="education__details">
+                            <li class="education__detail"><strong>Inriktning:</strong> Molnarkitektur och infrastruktur som kod (IaC).</li>
+                            <li class="education__detail"><strong>Översikt:</strong> Branschcertifiering som validerar förmågan att designa, driftsätta och skala säkra och kostnadseffektiva applikationer i molnmiljö. Omfattar IAM-behörighetsmodeller, VPC-nätverkstopologi, containerorkestrering samt automatiserad disaster recovery.</li>
                         </ul>
                     </section>
                 </li>
-                <li>
-                    <section >
-                        <h2>Avancerad systemprogrammering i Rust och C++</h2>
-                        <h3>Fristående yrkesutbildning / Vidareutbildning | 2024</h3>
-                        <ul>
-                            <li><b>Inriktning:</b> Minnessäkerhet och lågnivåoptimering.</li>
-                            <li><b>Översikt::</b> Fördjupning i modern systemprogrammering med fokus på minneshantering utan skräpsamlare (garbage collection), samtidighet (concurrency), lock-free datastrukturer samt kompilatoroptimeringar för prestandakritiska applikationer.</li>
+                <li class="education__item">
+                    <section>
+                        <h2 class="education__title">Avancerad systemprogrammering i Rust och C++</h2>
+                        <p class="education__institution">Fristående yrkesutbildning / Vidareutbildning | 2024</p>
+                        <ul class="education__details">
+                            <li class="education__detail"><strong>Inriktning:</strong> Minnessäkerhet och lågnivåoptimering.</li>
+                            <li class="education__detail"><strong>Översikt:</strong> Fördjupning i modern systemprogrammering med fokus på minneshantering utan skräpsamlare (garbage collection), samtidighet (concurrency), lock-free datastrukturer samt kompilatoroptimeringar för prestandakritiska applikationer.</li>
                         </ul>
                     </section>
                 </li>
@@ -75,16 +75,14 @@
         </main>
 
         <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
-        <footer>
-            <article>
-                <h2>Tack för att du besöker min portfolio!</h2>
-                <ul>
-                    <li><a href="contact.html">Kontakta mig</a></li> 
-                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
-                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-                </ul>
-                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
-            </article>
+        <footer class="footer">
+            <h2 class="footer__thank-you">Tack för att du besöker min portfolio!</h2>
+            <ul class="footer__list">
+                <li class="footer__item"><a class="footer__link" href="contact.html">Kontakta mig</a></li>
+                <li class="footer__item"><a class="footer__link" href="https://github.com/" target="_blank" rel="noopener">Github (öppnas i ny flik)</a></li>
+                <li class="footer__item"><a class="footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn (öppnas i ny flik)</a></li>
+            </ul>
+            <p class="footer__disclaimer"><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
         </footer>
     </body>
 </html>

@@ -1,0 +1,94 @@
+.banner{}
+.banner__title {}
+.banner__image {}
+
+.nav {}
+.nav__list{}
+.nav__item{}
+.nav__link{}
+.nav__link--active{}
+
+.main{}
+.main__title{}
+
+.about-me {}
+.about-me__title {}
+.about-me__subtitle {}
+.about-me__text {}
+
+.portrait{}
+.portrait__image{}
+
+.portrait-fig{}
+.portrait-fig__img{}
+.portrait-fig__caption{}
+
+.recent-project{}
+.recent-project__title{}
+.recent-project__subtitle{}
+.recent-project__role{}
+.recent-project__section-title{}
+.recent-project__text{}
+.recent-project__text--description{}
+.recent-project__text--outcome{}
+.recent-project__list{}
+.recent-project__item{}
+
+.recent-education{}
+.recent-education__title{}
+.recent-education__subtitle {}
+.recent-education__institution{}
+.recent-education__list{}
+.recent-education__item{}
+
+.competencies{}
+.competencies__title{}
+.competencies__intro {}
+.competencies__table {}
+.competencies__caption {}
+.competencies__header {}
+.competencies__row {}
+.competencies__column-header {}
+.competencies__row--body {}
+.competencies__body {}
+.competencies__skill {}
+.competencies__text {}
+
+.contact-form{}
+.contact-form__group{}
+.contact-form__label{}
+.contact-form__input{}
+.contact-form__submit-button{}
+.contact-form__feedback{}
+
+.projects{}
+.projects__heading{}
+.projects__item{}
+.projects__title{}
+.projects__section-title{}
+.projects__text{}
+.projects__text--description{}
+.projects__text--outcome{}
+.projects__role{}
+.projects__list{}
+.projects__list-item{}
+
+.education {}
+.education__item {}
+.education__title {}
+.education__institution {}
+.education__details {}
+.education__detail {}
+
+.confirmation{}
+.confirmation__subtitle {}
+.confirmation__text {}  
+.confirmation__text-error {}
+.confirmation__link {}
+
+.footer{}
+.footer__thank-you {}
+.footer__list {}
+.footer__item {}
+.footer__link {}
+.footer__disclaimer {}

@@ -3,59 +3,59 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Kompetenser och färdigheter för Mr Beast exempelvis programmering, webbutveckling, databashantering och projektledning.">
-        <title>Mr. Beast - Kompetenser</title>
-        <link rel="stylesheet" href="../css/stylesheet.css">
-        <script src="../javaScript/script.js" defer></script>
+        <meta name="description" content="Kompetenser och färdigheter för Mr Beast, exempelvis programmering, webbutveckling, databashantering och projektledning.">
+        <title>Mr Beast - Kompetenser</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/script.js" defer></script>
     </head>
     <body>
         <!--bild som header(?), css.-->
         <header class="banner">
-            <h1>Mr Beast Portfolio</h1>
-            <img class="banner__image" src="../photos/header.png" height="250" alt="">
+            <h1 class="banner__title">Mr Beast Portfolio</h1>
+            <img class="banner__image" src="../photos/header.png" height="250" width="1200" alt="">
+
+            <!--navigations fält för att ta sig till olika sidor.-->
+            <nav class="nav" aria-label="Huvudmeny">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="../index.html">Startsida</a></li>
+                    <li class="nav__item"><a class="nav__link" href="about-me.html">Om mig</a></li>
+                    <li class="nav__item"><a class="nav__link" href="education.html">Utbildning</a></li>
+                    <li class="nav__item"><a class="nav__link  nav__link--active" href="competencies.html" aria-current="page">Kompetenser</a></li>
+                    <li class="nav__item"><a class="nav__link" href="projects.html">Mina projekt</a></li>
+                    <li class="nav__item"><a class="nav__link" href="contact.html">Kontakta mig</a></li>
+                </ul>
+            </nav>
         </header>
 
-        <!--navigations fält för att ta sig till olika sidor.-->
-        <nav aria-label="Huvudmeny">
-            <ul>
-                <li><a href="../index.html">Startsida</a></li>
-                <li><a href="aboutMe.html">Om mig</a>  </li>
-                <li><a href="education.html">Utbildning</a></li>
-                <li><a href="competencies.html">Kompetenser</a></li>
-                <li><a href="projects.html">Mina projekt</a></li>
-                <li><a href="contact.html">Kontakta mig</a></li>
-            </ul>
-        </nav>
-
         <!--huvudinnehåll-->
-        <main>
-            <section>
-                <h2>Kompetenser</h2>
-                <p>Här kan du läsa om mina kompetenser och färdigheter.</p>
+        <main class="main">
+            <section class="competencies" aria-labelledby="competencies-heading">
+                <h2 class="competencies__title" id="competencies-heading">Kompetenser</h2>
+                <p class="competencies__intro">Här kan du läsa om mina kompetenser och färdigheter.</p>
                 <table class="competencies__table">
-                    <caption>Kompetenser och färdigheter</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Kompetens</th>
-                            <th scope="col">Beskrivning</th>                           
+                    <caption class="competencies__caption">Kompetenser och färdigheter</caption>
+                    <thead class="competencies__header">
+                        <tr class="competencies__row">
+                            <th class="competencies__column-header" scope="col">Kompetens</th>
+                            <th class="competencies__column-header" scope="col">Beskrivning</th>                           
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr>
-                            <td>Programmering</td>
-                            <td>Jag har erfarenhet av flera programmeringsspråk, inklusive Python, C# och JavaScript.</td>
+                    <tbody class="competencies__body">
+                        <tr class="competencies__row competencies__row--body">
+                            <th class="competencies__skill" scope="row">Programmering</th>
+                            <td class="competencies__text">Jag har erfarenhet av flera programmeringsspråk, inklusive Python, C# och JavaScript.</td>
                         </tr>
-                        <tr>
-                            <td>Webbutveckling</td>
-                            <td>Jag kan skapa responsiva webbplatser med HTML, CSS och JavaScript.</td>
+                        <tr class="competencies__row competencies__row--body">
+                            <th class="competencies__skill" scope="row">Webbutveckling</th>
+                            <td class="competencies__text">Jag kan skapa responsiva webbplatser med HTML, CSS och JavaScript.</td>
                         </tr>
-                        <tr>
-                            <td>Databashantering</td>
-                            <td>Jag har kunskap om SQL och databashanteringssystem som MySQL.</td>
+                        <tr class="competencies__row competencies__row--body">
+                            <th class="competencies__skill" scope="row">Databashantering</th>
+                            <td class="competencies__text">Jag har kunskap om SQL och databashanteringssystem som MySQL.</td>
                         </tr>
-                        <tr>
-                            <td>Projektledning</td>
-                            <td>Jag har erfarenhet av att leda projekt och samarbeta i team för att uppnå mål och använda exempelvis github projects för att strukturera projekt.</td>
+                        <tr class="competencies__row competencies__row--body">
+                            <th class="competencies__skill" scope="row">Projektledning</th>
+                            <td class="competencies__text">Jag har erfarenhet av att leda projekt och samarbeta i team för att uppnå mål och använda exempelvis GitHub Projects för att strukturera projekt.</td>
                         </tr>
                     </tbody>
                 </table>
@@ -63,16 +63,14 @@
         </main>
 
         <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
-        <footer>
-            <article>
-                <h2>Tack för att du besöker min portfolio!</h2>
-                <ul>
-                    <li><a href="contact.html">Kontakta mig</a></li>
-                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
-                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-                </ul>
-                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
-            </article>
+        <footer class="footer">
+            <h2 class="footer__thank-you">Tack för att du besöker min portfolio!</h2>
+            <ul class="footer__list">
+                <li class="footer__item"><a class="footer__link" href="contact.html">Kontakta mig</a></li>
+                <li class="footer__item"><a class="footer__link" href="https://github.com/" target="_blank" rel="noopener">Github (öppnas i ny flik)</a></li>
+                <li class="footer__item"><a class="footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn (öppnas i ny flik)</a></li>
+            </ul>
+            <p class="footer__disclaimer"><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
         </footer>
     </body>
 </html>

@@ -4,113 +4,107 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Detaljerad översikt och systemarkitektur för Mr Beasts utvecklingsprojekt inom nätverkssäkerhet, spelmodifiering i java och automatiserad testning.">
-        <title>Mr. Beast - Projekt</title>
-        <link rel="stylesheet" href="../css/stylesheet.css">
-        <script src="../javaScript/script.js" defer></script>
+        <title>Mr Beast - Projekt</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/script.js" defer></script>
     </head>
     <body>
         <!--bild som header(?), css.-->
         <header class="banner">
-            <h1>Mr Beast Portfolio</h1>
-            <img class="banner__image" src="../photos/header.png" height="250" alt="">
+            <h1 class="banner__title">Mr Beast Portfolio</h1>
+            <img class="banner__image" src="../photos/header.png" height="250" width="1200" alt="">
+              
+            <!--navigations fält för att ta sig till olika sidor.-->
+            <nav class="nav" aria-label="Huvudmeny">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="../index.html">Startsida</a></li>
+                    <li class="nav__item"><a class="nav__link" href="about-me.html">Om mig</a></li>
+                    <li class="nav__item"><a class="nav__link" href="education.html">Utbildning</a></li>
+                    <li class="nav__item"><a class="nav__link" href="competencies.html">Kompetenser</a></li>
+                    <li class="nav__item"><a class="nav__link nav__link--active" href="projects.html" aria-current="page">Mina projekt</a></li>
+                    <li class="nav__item"><a class="nav__link" href="contact.html">Kontakta mig</a></li>
+                </ul>
+            </nav>
         </header>
 
-        <!--navigations fält för att ta sig till olika sidor.-->
-        <nav aria-label="Huvudmeny">
-            <ul>
-                <li><a href="../index.html">Startsida</a></li>
-                <li><a href="aboutMe.html">Om mig</a>  </li>
-                <li><a href="education.html">Utbildning</a></li>
-                <li><a href="competencies.html">Kompetenser</a></li>
-                <li><a href="projects.html">Mina projekt</a></li>
-                <li><a href="contact.html">Kontakta mig</a></li>
-            </ul>
-        </nav>
-
         <!--huvudinnehåll-->
-        <main>
-            <article class="projects">
-                <h2>Projekt</h2>
+        <main class="main">
+            <section class="projects" aria-labelledby="projects-heading">
+                <h2 class="projects__heading" id="projects-heading">Mina projekt</h2>
                 <!--självhostad nätverksövervakning-->
-                <section class="projects__uneven">
-                    <header>
-                        <h3>Självhostad nätverksövervakning</h3>
-                        <h4>Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP</h4>
-                    </header>
+                <section class="projects__item">
+                    <h3 class="projects__title">Självhostad nätverksövervakning</h3>
+                    <p class="projects__role">Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP</p>
 
-                    <h3>översikt</h3>
-                        <p>En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
+                    <h4 class="projects__section-title">Översikt</h4>
+                        <p class="projects__text projects__text--description">En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
                             Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
-                    <h3>Akritektur & implementation</h3>
-                        <ul>
-                            <li><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
-                            <li><strong>Krpyterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
+                    <h4 class="projects__section-title">Arkitektur & implementation</h4>
+                        <ul class="projects__list">
+                            <li class="projects__list-item"><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
+                            <li class="projects__list-item"><strong>Krypterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
                                 utan att öppna portar i brandväggen mot det publika internet.</li>
-                            <li><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
+                            <li class="projects__list-item"><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
                         </ul>
 
-                    <h3>Tekniska utmaningar & Resultat</h3>
-                        <p>Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. 
+                    <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
+                        <p class="projects__text projects__text--outcome">Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. 
                             Problemet löstes genom att konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans nätverksstack, vilket resulterade i minimal latens och noll exponerade portar.</p>
                 </section>
 
                 <!--Klientsidig spelmodifiering-->
-                <section>
-                    <header>
-                        <h3>Klientsidig spelmodifiering</h3>
-                        <h4>Roll: Mjukvaruutvecklare | Tech Stack: Java, Fabric API, Mixins, Gradle, Git</h4>
-                    </header>
+                <section class="projects__item">
+                    <h3 class="projects__title">Klientsidig spelmodifiering</h3>
+                    <p class="projects__role">Roll: Mjukvaruutvecklare | Tech Stack: Java, Fabric API, Mixins, Gradle, Git</p>
 
-                    <h3>översikt</h3>
-                        <p>En modifikation för en Java-baserad spelmotor som utökar befintliga datakomponenter, anpassar användargränssnittet och optimerar klientens renderingsflöde. 
+
+                    <h4 class="projects__section-title">Översikt</h4>
+                        <p class="projects__text projects__text--description">En modifikation för en Java-baserad spelmotor som utökar befintliga datakomponenter, anpassar användargränssnittet och optimerar klientens renderingsflöde. 
                             Projektet modifierar spelets exekvering under körning utan att ändra den ursprungliga källkoden.</p>
-                    <h3>Akritektur & implementation</h3>
-                        <ul>
-                            <li><strong>Bytecode-injektion:</strong> Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop.</li>
-                            <li><strong>Designmönster:</strong> Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt.</li>
-                            <li><strong>Datakomponenter:</strong> Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering.</li>
+                    <h4 class="projects__section-title">Arkitektur & implementation</h4>
+                        <ul class="projects__list">
+                            <li class="projects__list-item"><strong>Bytecode-injektion:</strong> Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop.</li>
+                            <li class="projects__list-item"><strong>Designmönster:</strong> Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt.</li>
+                            <li class="projects__list-item"><strong>Datakomponenter:</strong> Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering.</li>
                         </ul>
 
-                    <h3>Tekniska utmaningar & Resultat</h3>
-                        <p>Klientsidiga modifikationer riskerar att skapa flaskhalsar i huvudtråden och sänka bildfrekvensen (FPS). 
+                    <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
+                        <p class="projects__text projects__text--outcome">Klientsidiga modifikationer riskerar att skapa flaskhalsar i huvudtråden och sänka bildfrekvensen (FPS). 
                             Genom att avlasta tunga beräkningar till asynkrona trådar och cacha frekvent lästa datastrukturer bibehölls stabil frametime även i beräkningstunga scenarier.</p>
                 </section>
 
                                 <!--Automatiserat testramverk-->
-                <section class="projects__uneven">
-                    <header>
-                        <h3>Automatiserat testramverk</h3>
-                        <h4>Roll: QA-ingenjör & Testautomatiserare | Tech Stack: C#, Playwright, xUnit, GitHub Actions</h4>
-                    </header>
+                <section class="projects__item">
+                    <h3 class="projects__title">Automatiserat testramverk</h3>
+                    <p class="projects__role">Roll: QA-ingenjör & Testautomatiserare | Tech Stack: C#, Playwright, xUnit, GitHub Actions</p>
 
-                    <h3>översikt</h3>
-                        <p>Ett skalbart ramverk för automatiserad end-to-end-testning (E2E) och API-verifiering av responsiva webbapplikationer. 
+
+                    <h4 class="projects__section-title">Översikt</h4>
+                        <p class="projects__text projects__text--description">Ett skalbart ramverk för automatiserad end-to-end-testning (E2E) och API-verifiering av responsiva webbapplikationer. 
                             Testsviten säkerställer att kritiska användarflöden och layouter fungerar konsekvent över olika webbläsarmotorer och skärmupplösningar.</p>
-                    <h3>Akritektur & implementation</h3>
-                        <ul>
-                            <li><strong>Page Object Model:</strong> Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen.</li>
-                            <li><strong>Cross-viewport-testing:</strong> Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation.</li>
-                            <li><strong>CI/CD-integration:</strong> Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar.</li>
+                    <h4 class="projects__section-title">Arkitektur & implementation</h4>
+                        <ul class="projects__list">
+                            <li class="projects__list-item"><strong>Page Object Model:</strong> Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen.</li>
+                            <li class="projects__list-item"><strong>Cross-viewport-testing:</strong> Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation.</li>
+                            <li class="projects__list-item"><strong>CI/CD-integration:</strong> Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar.</li>
                         </ul>
 
-                    <h3>Tekniska utmaningar & Resultat</h3>
-                        <p>Asynkrona nätverksanrop i moderna webbappar orsakade initialt instabila tester (flaky tests). 
+                    <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
+                        <p class="projects__text projects__text--outcome">Asynkrona nätverksanrop i moderna webbappar orsakade initialt instabila tester (flaky tests). 
                             Genom att ersätta statiska fördröjningar med händelsedrivna väntemekanismer och nätverksintercepting uppnåddes en deterministisk exekvering med hög tillförlitlighet.</p>
                 </section>
-            </article>
+            </section>
         </main>
 
         <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
-        <footer>
-             <article>
-                <h2>Tack för att du besöker min portfolio!</h2>
-                <ul>
-                    <li><a href="contact.html">Kontakta mig</a></li>
-                    <li><a href="https://github.com/" target="_blank" rel="noopener">Github</a></li>
-                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-                </ul>
-                <p><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
-            </article>
+        <footer class="footer">
+            <h2 class="footer__thank-you">Tack för att du besöker min portfolio!</h2>
+            <ul class="footer__list">
+                <li class="footer__item"><a class="footer__link" href="contact.html">Kontakta mig</a></li>
+                <li class="footer__item"><a class="footer__link" href="https://github.com/" target="_blank" rel="noopener">Github (öppnas i ny flik)</a></li>
+                <li class="footer__item"><a class="footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn (öppnas i ny flik)</a></li>
+            </ul>
+            <p class="footer__disclaimer"><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
         </footer>
     </body>
 </html>

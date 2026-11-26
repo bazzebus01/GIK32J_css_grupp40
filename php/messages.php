@@ -8,11 +8,12 @@ $message = trim($_POST['message'] ?? '');
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bekräftelse på skickat meddelande till Mr Beast, återkoppling om att meddelandet har skickats och att svar kommer så snart som möjligt.">
-  <title>Mr Beast - Kontaktbekräftelse</title>
-  <link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bekräftelse på skickat meddelande till Mr Beast, återkoppling om att meddelandet har skickats och att svar kommer så snart som möjligt.">
+    <title>Mr Beast - Kontaktbekräftelse</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/x-icon" href="../photos/favicon.ico">
   <script src="../js/script.js" defer></script>
 </head>
 <body>

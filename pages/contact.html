@@ -6,6 +6,7 @@
         <meta name="description" content="Kontakta Mr Beast för frågor om systemutveckling, konsultuppdrag eller tekniska samarbeten. Skicka ett meddelande via formuläret.">
         <title>Mr Beast - Kontaktuppgifter</title>
         <link rel="stylesheet" href="../css/style.css">
+        <link rel="icon" type="image/x-icon" href="../photos/favicon.ico">
         <script src="../js/script.js" defer></script>
     </head>
     <body>
@@ -35,25 +36,30 @@
             <form class="contact-form" action="../php/messages.php" method="post" id="contact">
                 <!-- namn -->
                 <div class="contact-form__group">
-                    <label class="contact-form__label" for="name">Ditt namn</label>
+                    <label class="contact-form__label" for="name">Skriv in ditt namn</label>
                     <input class="contact-form__input" type="text" id="name" name="name" required>
                 </div>
 
                 <!-- E-post adress -->
                 <div class="contact-form__group">
-                    <label class="contact-form__label" for="epost">E-postadress</label>
+                    <label class="contact-form__label" for="epost">Skriv in din e–postadress</label>
                     <input class="contact-form__input" type="email" id="epost" name="epost" required>
                 </div>
 
 
                 <!-- Meddelande för mail-->
                 <div class="contact-form__group">
-                    <label class="contact-form__label" for="message">Meddelande</label>
+                    <label class="contact-form__label" for="message">Här skriver du ditt meddelande</label>
                     <textarea class="contact-form__input" id="message" name="message" rows="4" cols="40" required></textarea>
                 </div>
 
                 
-                <button class="contact-form__submit-button" type="submit" data-js-action="submit-form" data-required-fields="name, epost, message">Skicka meddelande</button>
+                <button 
+                class="contact-form__submit-button" 
+                type="submit" 
+                data-js-action="submit-form" 
+                data-required-fields="name, epost, message">Skicka meddelande</button>
+
                 <p class="contact-form__feedback" data-js-target="form-feedback" aria-live="polite"></p>
             </form>
 

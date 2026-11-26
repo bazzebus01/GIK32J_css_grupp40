@@ -4,7 +4,9 @@
 
 .nav {}
 .nav__list{}
-.nav__item{}
+.nav__item{
+    padding: 5px;
+}
 .nav__link{}
 .nav__link--active{}
 
@@ -89,6 +91,8 @@
 .footer{}
 .footer__thank-you {}
 .footer__list {}
-.footer__item {}
+.footer__item {
+    padding: 5px;
+}
 .footer__link {}
 .footer__disclaimer {}

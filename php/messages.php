@@ -23,56 +23,33 @@ $message = trim($_POST['message'] ?? '');
             <img class="banner__image" src="../photos/header.png" height="250" width="1200" alt="">
             
             <!--navigations fält för att ta sig till olika sidor.-->
-            <nav class="nav" aria-label="Huvudmeny">
-                <ul class="nav__list">
-                    <li class="nav__item"><a class="nav__link" href="../index.html">Startsida</a></li>
-                    <li class="nav__item"><a class="nav__link" href="../pages/about-me.html">Om mig</a></li>
-                    <li class="nav__item"><a class="nav__link" href="../pages/education.html">Utbildning</a></li>
-                    <li class="nav__item"><a class="nav__link" href="../pages/competencies.html">Kompetenser</a></li>
-                    <li class="nav__item"><a class="nav__link" href="../pages/projects.html">Mina projekt</a></li>
-                    <li class="nav__item"><a class="nav__link" href="../pages/contact.html">Kontakta mig</a></li>
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item"><a class="main-nav__link" href="../index.html" aria-current="page">Startsida</a></li>
+                    <li class="main-nav__item"><a class="main-nav__link" href="../pages/about-me.html">Om mig</a></li>
+                    <li class="main-nav__item"><a class="main-nav__link" href="../pages/education.html">Utbildning</a></li>
+                    <li class="main-nav__item"><a class="main-nav__link" href="../pages/competencies.html">Kompetenser</a></li>
+                    <li class="main-nav__item"><a class="main-nav__link" href="../pages/projects.html">Mina projekt</a></li>
+                    <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="../pages/contact.html" aria-current="page">Kontakta mig</a></li>
                 </ul>
             </nav>
         </header>
-    <main class="main">
+    <main class="site-main">
         <section class="confirmation" aria-labelledby="confirmation-heading">
-    
-    <!-- 5. Servervalidering-->
-    <?php if($name === ''){ ?>
-        
-        <h2 class="confirmation__subtitle" id="confirmation-heading">Meddelandet kunde inte skickas!</h2>
-        <p class="confirmation__text confirmation__text--error" role="alert">Du måste ange ditt namn.</p>
-        <a class="confirmation__link" href="../pages/contact.html">Tillbaka</a>
-
-    <?php } elseif($email === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)){ ?>
-        <h2 class="confirmation__subtitle" id="confirmation-heading">Meddelandet kunde inte skickas!</h2>
-        <p class="confirmation__text confirmation__text--error" role="alert">Du måste ange en giltig e-postadress.</p>
-        <a class="confirmation__link" href="../pages/contact.html">Tillbaka</a>
-
-    <?php } elseif($message === ''){ ?>
-        
-        <h2 class="confirmation__subtitle" id="confirmation-heading">Meddelandet kunde inte skickas!</h2>
-        <p class="confirmation__text confirmation__text--error" role="alert">Meddelandet kan inte vara tomt.</p>
-        <a class="confirmation__link" href="../pages/contact.html">Tillbaka</a>
-        
-    <?php } else {?>
             <h2 class="confirmation__subtitle" id="confirmation-heading">Tack <?php echo htmlspecialchars($name)?> för ditt meddelande</h2>
             <p class="confirmation__text">Jag återkommer med svar så fort som möjligt till <?php echo htmlspecialchars($email)?>.</p>
-        
-    <?php }?>
-        
         </section>
 
   </main>
         <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
-        <footer class="footer">
-            <h2 class="footer__thank-you">Tack för att du besöker min portfolio!</h2>
-            <ul class="footer__list">
-                <li class="footer__item"><a class="footer__link" href="../pages/contact.html">Kontakta mig</a></li>
-                <li class="footer__item"><a class="footer__link" href="https://github.com/" target="_blank" rel="noopener">Github (öppnas i ny flik)</a></li>
-                <li class="footer__item"><a class="footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn (öppnas i ny flik)</a></li>
+        <footer class="site-footer">
+            <h2 class="site-footer__thank-you">Tack för att du besöker min portfolio!</h2>
+            <ul class="site-footer__list">
+                <li class="site-footer__item"><a class="site-footer__link" href="../pages/contact.html">Kontakta mig</a></li>
+                <li class="site-footer__item"><a class="site-footer__link" href="https://github.com/" target="_blank" rel="noopener">Github (öppnas i ny flik)</a></li>
+                <li class="site-footer__item"><a class="site-footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn (öppnas i ny flik)</a></li>
             </ul>
-            <p class="footer__disclaimer"><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
+            <p class="site-footer__disclaimer"><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
         </footer>
 </body>
 </html>

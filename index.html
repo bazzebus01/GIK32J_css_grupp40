@@ -1,83 +1,189 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Portfolio för Mr Beast, civilingenjör i datateknik och systemutvecklare. Utforska projekt, akademisk bakgrund och erfarenhet inom mjukvaruarkitektur.">
-        <title>Mr Beast – Systemutvecklare & Mjukvaruarkitekt | Portfolio</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="icon" type="image/x-icon" href="photos/favicon.ico">
-        <script src="js/script.js" defer></script>
-    </head>
-    <body>
-        <!--bild som header(?), css.-->
-        <header class="site-header">
-            <h1 class="site-header__banner-title">Mr Beast Portfolio</h1>
-            
-            <!--navigations fält för att ta sig till olika sidor.-->
-            <nav class="main-nav" aria-label="Huvudmeny">
-                <ul class="main-nav__list">
-                    <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Startsida</a></li>
-                    <li class="main-nav__item"><a class="main-nav__link" href="pages/about-me.html">Om mig</a></li>
-                    <li class="main-nav__item"><a class="main-nav__link" href="pages/education.html">Utbildning</a></li>
-                    <li class="main-nav__item"><a class="main-nav__link" href="pages/competencies.html">Kompetenser</a></li>
-                    <li class="main-nav__item"><a class="main-nav__link" href="pages/projects.html">Mina projekt</a></li>
-                    <li class="main-nav__item"><a class="main-nav__link" href="pages/contact.html">Kontakta mig</a></li>
-                </ul>
-            </nav>
-        </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio för Mr Beast, civilingenjör i datateknik och systemutvecklare. Utforska projekt, akademisk bakgrund och erfarenhet inom mjukvaruarkitektur."
+    />
+    <title>Mr Beast – Systemutvecklare & Mjukvaruarkitekt | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/x-icon" href="photos/favicon.ico" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <!--bild som header(?), css.-->
+    <header class="site-header">
+      <h1 class="site-header__banner-title">Mr Beast Portfolio</h1>
 
-        <!--huvudinnehåll-->
-        <main class="site-main">
-            <aside class="portrait">
-                <img class="portrait__image" src="photos/portrait.jpg" 
-                alt="Mr. Beast ser bestämd ut och kollar ovanför kameran i svart tjocktröja" width="250" height="333">
-            </aside>
-            
-            <!--senaste projekt-->
-            <section class="recent-project">
-                    <h2 class="recent-project__title">Senaste projektet</h2>
-                    <h3 class="recent-project__subtitle">Självhostad nätverksövervakning</h3>
-                        <p class="recent-project__role">Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP</p>
+      <!--navigations fält för att ta sig till olika sidor.-->
+      <nav class="main-nav" aria-label="Huvudmeny">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a
+              class="main-nav__link main-nav__link--active"
+              href="index.html"
+              aria-current="page"
+              >Startsida</a
+            >
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="pages/about-me.html">Om mig</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="pages/education.html">Utbildning</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="pages/competencies.html"
+              >Kompetenser</a
+            >
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="pages/projects.html"
+              >Mina projekt</a
+            >
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="pages/contact.html">Kontakta mig</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-                    <h3 class="recent-project__section-title">Översikt</h3>
-                        <p class="recent-project__text recent-project__text--description">En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
-                            Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
-                    <h3 class="recent-project__section-title">Arkitektur & implementation</h3>
-                        <ul class="recent-project__list">
-                            <li class="recent-project__item"><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
-                            <li class="recent-project__item"><strong>Krypterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
-                                utan att öppna portar i brandväggen mot det publika internet.</li>
-                            <li class="recent-project__item"><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
-                        </ul>
+    <!--huvudinnehåll-->
+    <main class="site-main">
+      <aside class="portrait">
+        <img
+          class="portrait__image"
+          src="photos/portrait.jpg"
+          alt="Mr. Beast ser bestämd ut och kollar ovanför kameran i svart tjocktröja"
+          width="250"
+          height="333"
+        />
+      </aside>
 
-                    <h3 class="recent-project__section-title">Tekniska utmaningar & Resultat</h3>
-                        <p class="recent-project__text recent-project__text--outcome">Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. 
-                            Problemet löstes genom att konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans nätverksstack, vilket resulterade i minimal latens och noll exponerade portar.</p>
-            </section>
+      <!--senaste projekt-->
+      <section class="highlighted-project">
+        <h2 class="highlighted-project__title">Utvalt projekt</h2>
+        <h3 class="highlighted-project__subtitle">
+          Självhostad nätverksövervakning
+        </h3>
+        <p class="highlighted-project__role">
+          Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker,
+          Pi-hole, Tailscale, DNS/TCP-IP
+        </p>
 
-            <!--senaste utbildning-->
-            <section class="recent-education">
-                <h2 class="recent-education__title">Senaste Utbildning</h2>
-                <h3 class="recent-education__subtitle">Civilingenjör i datateknik (Master of Science in Computer Science)</h3>
-                    <p class="recent-education__institution">Kungliga Tekniska Högskolan (KTH) | 2015 – 2020</p>
-                    <ul class="recent-education__list">
-                        <li class="recent-education__item"><strong>Inriktning:</strong> Distribuerade system och mjukvaruarkitektur.</li>
-                        <li class="recent-education__item"><strong>Översikt:</strong> Femårig akademisk utbildning med fokus på storskalig systemutveckling, algoritmteori, operativsystem och nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med praktisk konstruktion av feltoleranta och högpresterande mjukvarusystem.</li>
-                        <li class="recent-education__item"><strong>Examensarbete:</strong> Konsensusalgoritmer och latensoptimering i distribuerade nyckel-värde-databaser – en jämförande studie mellan Raft och Paxos under simulerade nätverkspartitioneringar.</li>
-                    </ul>            
-            </section> 
-        </main>
+        <h3 class="highlighted-project__section-title">Översikt</h3>
+        <p
+          class="highlighted-project__text highlighted-project__text--description"
+        >
+          En självhostad infrastruktur för nätverksövervakning, lokal
+          DNS-filtrering och krypterad fjärråtkomst, driftsatt på en
+          enkortsdator i Linux-miljö. Lösningen filtrerar bort skadlig trafik,
+          telemetri och spårning på nätverksnivå för samtliga anslutna klienter.
+        </p>
+        <h3 class="highlighted-project__section-title">
+          Arkitektur & implementation
+        </h3>
+        <ul class="highlighted-project__list">
+          <li class="highlighted-project__item">
+            <strong>Containerisering:</strong> Tjänsterna körs isolerat via
+            Docker. För att undvika prestandaförluster och NAT-komplikationer
+            vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.
+          </li>
+          <li class="highlighted-project__item">
+            <strong>Krypterad fjärråtkomst:</strong> Integrerat med ett
+            WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker
+            åtkomst till det lokala nätverket och dess DNS-resolver externt,
+            utan att öppna portar i brandväggen mot det publika internet.
+          </li>
+          <li class="highlighted-project__item">
+            <strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem
+            för att visualisera förfrågningsmönster, blockfrekvens och
+            svarstider i realtid.
+          </li>
+        </ul>
 
-        <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
-        <footer class="site-footer">
-            <h2 class="site-footer__thank-you">Tack för att du besöker min portfolio!</h2>
-            <ul class="site-footer__list">
-                <li class="site-footer__item"><a class="site-footer__link" href="pages/contact.html">Kontakta mig</a></li>
-                <li class="site-footer__item"><a class="site-footer__link" href="https://github.com/" target="_blank" rel="noopener">Github (öppnas i ny flik)</a></li>
-                <li class="site-footer__item"><a class="site-footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn (öppnas i ny flik)</a></li>
-            </ul>
-            <p class="site-footer__disclaimer"><strong>OBS! Detta är en fiktionell sida. Datan och personerna har ingen koppling.</strong></p>
-        </footer>
-    </body>
+        <h3 class="highlighted-project__section-title">
+          Tekniska utmaningar & Resultat
+        </h3>
+        <p class="highlighted-project__text highlighted-project__text--outcome">
+          Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod
+          initialt DNS-läckor och routing-konflikter. Problemet löstes genom att
+          konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans
+          nätverksstack, vilket resulterade i minimal latens och noll exponerade
+          portar.
+        </p>
+      </section>
+
+      <!--senaste utbildning-->
+      <section class="highlighted-education">
+        <h2 class="highlighted-education__title">Utvald Utbildning</h2>
+        <h3 class="highlighted-education__subtitle">
+          Civilingenjör i datateknik (Master of Science in Computer Science)
+        </h3>
+        <p class="highlighted-education__institution">
+          Kungliga Tekniska Högskolan (KTH) | 2015 – 2020
+        </p>
+        <ul class="highlighted-education__list">
+          <li class="highlighted-education__item">
+            <strong>Inriktning:</strong> Distribuerade system och
+            mjukvaruarkitektur.
+          </li>
+          <li class="highlighted-education__item">
+            <strong>Översikt:</strong> Femårig akademisk utbildning med fokus på
+            storskalig systemutveckling, algoritmteori, operativsystem och
+            nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med
+            praktisk konstruktion av feltoleranta och högpresterande
+            mjukvarusystem.
+          </li>
+          <li class="highlighted-education__item">
+            <strong>Examensarbete:</strong> Konsensusalgoritmer och
+            latensoptimering i distribuerade nyckel-värde-databaser – en
+            jämförande studie mellan Raft och Paxos under simulerade
+            nätverkspartitioneringar.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!--fotnot, länk till "contact" och länkar som github, linkedin m.m.-->
+    <footer class="site-footer">
+      <h2 class="site-footer__thank-you">
+        Tack för att du besöker min portfolio!
+      </h2>
+      <ul class="site-footer__list">
+        <li class="site-footer__item">
+          <a class="site-footer__link" href="pages/contact.html"
+            >Kontakta mig</a
+          >
+        </li>
+        <li class="site-footer__item">
+          <a
+            class="site-footer__link"
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener"
+            >Github (öppnas i ny flik)</a
+          >
+        </li>
+        <li class="site-footer__item">
+          <a
+            class="site-footer__link"
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn (öppnas i ny flik)</a
+          >
+        </li>
+      </ul>
+      <p class="site-footer__disclaimer">
+        <strong
+          >OBS! Detta är en fiktionell sida. Datan och personerna har ingen
+          koppling.</strong
+        >
+      </p>
+    </footer>
+  </body>
 </html>

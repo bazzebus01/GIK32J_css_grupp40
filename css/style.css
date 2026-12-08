@@ -1,9 +1,3 @@
-@media (max-width: 750px ){
-    .main-nav__list{
-        display: inline-block;
-        flex-direction: column;
-}}
-
 :root {
     --bg-primary: #0a0c10;
     --bg-secondary: #12151c;
@@ -39,7 +33,6 @@ body {
     font-size: 2.5rem;
     text-align: center;
 }
-.site-header__banner-image {} /*remove? in html too.*/
 
 .main-nav {
     border-bottom: 0.11em solid var(--border-subtle);
@@ -49,6 +42,7 @@ body {
     list-style: none;
 
     display: flex;
+    flex-direction: column;
     gap: 1rem;
     padding: 0;
     align-items: center;
@@ -56,61 +50,158 @@ body {
 }
 .main-nav__item{
     width: 100%;
-    padding: 5px;
+    padding: 0.5rem;
     text-align: center;
 }
 
 .main-nav__link{
     text-decoration: none;
-    color: var(--text-secondary);
+    color: var(--text-primary);
     padding: 1.15em;
     display: block;
 }
 
 .main-nav__link:hover{
-    color: var(--accent);
+    color: var(--accent-hover);
     transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
 }
 
 .main-nav__link--active{
     text-decoration: underline;
     text-underline-offset: 0.3em;
+    color: var(--accent);
 }
 
-.site-main{}
-.site-main__title{}
+.site-main{
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+.site-main__title{
+}
 
+.portrait {
+  background-color: var(--bg-secondary);
+  float: right;
+  padding: 1rem;
+  text-align: center;
+}
+.portrait__image {
+  border: 1px solid var(--border-accent);
+  border-radius: 50%;
+  max-width: 100%;
+}
+
+.highlighted-project {
+  background-color: var(--bg-secondary);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.highlighted-project__title {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+.highlighted-project__subtitle {
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+}
+.highlighted-project__role {
+  color: var(--text-primary);
+}
+.highlighted-project__section-title {
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+}
+.highlighted-project__text {
+  color: var(--text-primary);
+}
+.highlighted-project__text--description {
+  color: var(--text-primary);
+}
+.highlighted-project__text--outcome {
+  color: var(--text-primary);
+}
+.highlighted-project__list {
+  color: var(--text-primary);
+}
+.highlighted-project__item {
+  color: var(--text-primary);
+}
+
+.highlighted-education {
+  background-color: var(--bg-secondary);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.highlighted-education__title {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+.highlighted-education__subtitle {
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+}
+.highlighted-education__institution {
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+}
+.highlighted-education__list {
+  color: var(--text-primary);
+}
+.highlighted-education__item {
+  margin-bottom: 1rem;
+}
 .about-me {
-    
+  display: block;
+  background-color: var(--bg-secondary);
+  padding: 2rem;
 }
-.about-me__title {}
-.about-me__subtitle {}
-.about-me__text {}
+.about-me__title {
+  color: var(--accent);
+}
+.about-me__subtitle {
+  color: var(--accent);
+}
+.about-me__text {
+  color: var(--text-primary);
+}
 
-.portrait{}
-.portrait__image{}
+.portrait-fig {
+  margin: 0;
+  text-align: center;
+}
+.portrait-fig__img {
+  height: auto;
+  max-width: 100%;
+  border: 1px solid var(--border-accent);
+  border-radius: 50%;
+}
+.portrait-fig__caption {
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
 
-.portrait-fig{}
-.portrait-fig__img{}
-.portrait-fig__caption{}
+@media (min-width: 750px) {
+  .about-me {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .about-me__title {
+    grid-column: 1;
+  }
+  .about-me__subtitle {
+    grid-column: 1;
+  }
+  .about-me__text {
+    grid-column: 1;
+  }
 
-.recent-project{}
-.recent-project__title{}
-.recent-project__subtitle{}
-.recent-project__role{}
-.recent-project__section-title{}
-.recent-project__text{}
-.recent-project__text--description{}
-.recent-project__text--outcome{}
-.recent-project__list{}
-.recent-project__item{}
-
-.recent-education{}
-.recent-education__title{}
-.recent-education__subtitle {}
-.recent-education__institution{}
-.recent-education__list{}
-.recent-education__item{}
+  .portrait-fig {
+    grid-column: 2;
+    grid-row: 2 / span 3;
+  }
+}
 
 .education {}
 .education__item {}
@@ -119,21 +210,70 @@ body {
 .education__details {}
 .education__detail {}
 
-/*bazzes sektion*/
-.competencies{}
-.competencies__title{}
-.competencies__intro {}
-.competencies__table-body {}
-.competencies__overview {}
-.competencies__context {}
-.competencies__table-header {}
-.competencies__row {}
-.competencies__column-title {}
-.competencies__skill {}
-.competencies__text {}
+/*competencies*/
+.competencies{
+    width: 100%;
+    text-align: center;
+}
+.competencies__title{
+    color: var(--accent);
+    max-width: 65ch;
+    margin: 0 auto;
+}
+.competencies__intro {
+    color: var(--text-secondary);
+    max-width: 65ch;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+
+}
+
+.competencies__overview {
+    background-color: var(--bg-secondary);
+    margin: auto;
+    display: table;
+    width: 95ch; /*till dator*/
+    table-layout:fixed;
+    border-collapse: collapse;
+
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 6px var(--border-accent);
+}
+
+.competencies__table-body  {}
 
 
+.competencies__context {
+    color: var(--text-primary); 
+    font-size: 1.5rem;
 
+}
+
+
+.competencies__table-header {
+}
+
+.competencies__row {
+}
+
+.competencies__column-title {
+    color: var(--accent);
+    font-size: 1.2rem;
+    
+}
+.competencies__skill {
+    color: var(--text-primary);
+    padding: 1.5rem;
+}
+.competencies__text {
+    padding: 1.5rem;
+    text-align: left;
+    color: var(--text-secondary);
+
+}
+
+
+/*contact form*/
 .contact-form{}
 .contact-form__group{}
 .contact-form__instructions{}
@@ -141,33 +281,91 @@ body {
 .contact-form__submit-button{}
 .contact-form__feedback{}
 
-.projects{}
-.projects__heading{}
-.projects__item{}
-.projects__title{}
+
+/* projects*/
+.projects{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(43ch, 1fr));
+
+    max-width: 100%;
+}
+.projects__heading{
+    grid-column: 1 / -1; /*titel av sektion sidan. gör att titeln visas på en egen "rad"*/
+    text-align: center;
+    color: var(--accent);
+    margin: auto;
+}
+.projects__item{
+    /*färger och skugga*/
+    background-color: var(--bg-secondary);
+    box-shadow: 0 4px 6px var(--border-accent);
+    
+    
+    max-width: 100%;
+
+
+
+    padding-left: 3rem;
+    padding-right: 3rem;
+    margin: 0;
+    margin-top: 2rem;
+    text-align: center;
+
+}
+
+
+
+.projects__title{
+    color: var(--accent);
+}
+
 .projects__section-context{}
-.projects__text{}
+
+.projects__text{
+    color: var(--text-secondary)
+}
+
 .projects__text--description{}
+
 .projects__text--outcome{}
-.projects__role{}
+
+.projects__role{
+    color: var(--text-secondary)
+}
+
 .projects__list{}
-.projects__list-item{}
+
+.projects__list-item{
+    color: var(--text-secondary)
+}
+
+/*"sub-category" titel på arkitektur och implementation*/
+.projects__sub-cat{
+    color: var(--text-primary);
+}
 
 
-
+/*confirmation text (PHP)*/
 .confirmation{}
 .confirmation__subtitle {}
 .confirmation__text {}  
 .confirmation__text-error {}
 .confirmation__link {}
 
+
+
+
+/* footer */
 .site-footer{
     background-color: var(--bg-secondary);
     text-align: center;
     padding-top: 0.7rem;
     padding-bottom: 1rem;
+
+    box-shadow: 0 -4px 6px var(--border-accent);
 }
 .site-footer__thank-you {
+    color: var(--accent);
 }
 
 .site-footer__list {
@@ -194,3 +392,20 @@ body {
     transform: scale(1.1);
 }
 .site-footer__disclaimer {}
+
+@media (min-width: 750px ){
+    .main-nav__list{
+        flex-direction: row;
+    }
+
+    .projects{
+    grid-template-columns: repeat(auto-fit, minmax(74ch, 1fr));
+
+    }
+    .projects__item{
+        width: 65ch;
+        margin: auto;
+        margin-top: 2rem;
+        padding: 2rem; 
+    }
+}

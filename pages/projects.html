@@ -41,10 +41,13 @@
                             Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
                     <h4 class="projects__section-title">Arkitektur & implementation</h4>
                         <ul class="projects__list">
-                            <li class="projects__list-item"><strong>Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.</li>
-                            <li class="projects__list-item"><strong>Krypterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.
+                            
+                            </li>
+
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Krypterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
                                 utan att öppna portar i brandväggen mot det publika internet.</li>
-                            <li class="projects__list-item"><strong>Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
                         </ul>
 
                     <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
@@ -63,9 +66,9 @@
                             Projektet modifierar spelets exekvering under körning utan att ändra den ursprungliga källkoden.</p>
                     <h4 class="projects__section-title">Arkitektur & implementation</h4>
                         <ul class="projects__list">
-                            <li class="projects__list-item"><strong>Bytecode-injektion:</strong> Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop.</li>
-                            <li class="projects__list-item"><strong>Designmönster:</strong> Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt.</li>
-                            <li class="projects__list-item"><strong>Datakomponenter:</strong> Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Bytecode-injektion:</strong> Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Designmönster:</strong> Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Datakomponenter:</strong> Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering.</li>
                         </ul>
 
                     <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
@@ -84,9 +87,9 @@
                             Testsviten säkerställer att kritiska användarflöden och layouter fungerar konsekvent över olika webbläsarmotorer och skärmupplösningar.</p>
                     <h4 class="projects__section-title">Arkitektur & implementation</h4>
                         <ul class="projects__list">
-                            <li class="projects__list-item"><strong>Page Object Model:</strong> Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen.</li>
-                            <li class="projects__list-item"><strong>Cross-viewport-testing:</strong> Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation.</li>
-                            <li class="projects__list-item"><strong>CI/CD-integration:</strong> Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Page Object Model:</strong> Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">Cross-viewport-testing:</strong> Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation.</li>
+                            <li class="projects__list-item"><strong class="projects__sub-cat">CI/CD-integration:</strong> Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar.</li>
                         </ul>
 
                     <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>

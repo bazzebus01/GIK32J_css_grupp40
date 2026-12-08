@@ -1,19 +1,88 @@
-.site-header{}
-.site-header__banner-title {}
-.site-header__banner-image {}
+@media (max-width: 750px ){
+    .main-nav__list{
+        display: inline-block;
+        flex-direction: column;
+}}
 
-.main-nav {}
-.main-nav__list{}
-.main-nav__item{
-    padding: 5px;
+:root {
+    --bg-primary: #0a0c10;
+    --bg-secondary: #12151c;
+    --bg-hover: #1c1f28;
+
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-accent: rgba(99, 102, 241, 0.45);
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+
+    --accent: #6366f1;
+    --accent-hover: #93a3b8;
+
+    --button-hover: rgba(255, 255, 255, 0.2);
+
 }
-.main-nav__link{}
-.main-nav__link--active{}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.5;
+    
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.site-header{
+    background-color: var(--bg-secondary);
+}
+.site-header__banner-title {
+    padding-top: 1rem;
+    font-size: 2.5rem;
+    text-align: center;
+}
+.site-header__banner-image {} /*remove? in html too.*/
+
+.main-nav {
+    border-bottom: 0.11em solid var(--border-subtle);
+}
+.main-nav__list{
+    background-color: var(--bg-secondary);
+    list-style: none;
+
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+    align-items: center;
+    height: auto;
+}
+.main-nav__item{
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+}
+
+.main-nav__link{
+    text-decoration: none;
+    color: var(--text-secondary);
+    padding: 1.15em;
+    display: block;
+}
+
+.main-nav__link:hover{
+    color: var(--accent);
+    transform: scale(1.1);
+}
+
+.main-nav__link--active{
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
 
 .site-main{}
 .site-main__title{}
 
-.about-me {}
+.about-me {
+    
+}
 .about-me__title {}
 .about-me__subtitle {}
 .about-me__text {}
@@ -43,6 +112,14 @@
 .recent-education__list{}
 .recent-education__item{}
 
+.education {}
+.education__item {}
+.education__title {}
+.education__institution {}
+.education__details {}
+.education__detail {}
+
+/*bazzes sektion*/
 .competencies{}
 .competencies__title{}
 .competencies__intro {}
@@ -76,12 +153,7 @@
 .projects__list{}
 .projects__list-item{}
 
-.education {}
-.education__item {}
-.education__title {}
-.education__institution {}
-.education__details {}
-.education__detail {}
+
 
 .confirmation{}
 .confirmation__subtitle {}
@@ -89,11 +161,36 @@
 .confirmation__text-error {}
 .confirmation__link {}
 
-.site-footer{}
-.site-footer__thank-you {}
-.site-footer__list {}
-.site-footer__item {
-    padding: 5px;
+.site-footer{
+    background-color: var(--bg-secondary);
+    text-align: center;
+    padding-top: 0.7rem;
+    padding-bottom: 1rem;
 }
-.site-footer__link {}
+.site-footer__thank-you {
+}
+
+.site-footer__list {
+    list-style: none;
+    display: inline-block;
+    flex-direction: column;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.site-footer__item {
+    padding: 0.7rem;
+}
+.site-footer__link {
+    text-decoration: none;
+    
+    color: var(--text-secondary);
+
+    display: block;
+}
+
+.site-footer__link:hover {
+    color: var(--accent);
+    transform: scale(1.1);
+}
 .site-footer__disclaimer {}

@@ -20,7 +20,6 @@ $message = trim($_POST['message'] ?? '');
         <!--bild som header(?), css.-->
         <header class="banner">
             <h1 class="banner__title">Mr Beast Portfolio</h1>
-            <img class="banner__image" src="../photos/header.png" height="250" width="1200" alt="">
             
             <!--navigations fält för att ta sig till olika sidor.-->
             <nav class="main-nav" aria-label="Huvudmeny">

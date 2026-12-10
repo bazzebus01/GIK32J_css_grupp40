@@ -426,14 +426,18 @@ body {
 
 /*confirmation text (PHP)*/
 .confirmation {
+  background-color:var(--bg-secondary);
+  max-width: 65ch;
+  margin: 0 auto;
+  box-shadow: 0 4px 6px var(--border-accent);
+  padding: 1rem;
+  text-align: center;
 }
 .confirmation__subtitle {
+  color: var(--accent)
 }
 .confirmation__text {
-}
-.confirmation__text-error {
-}
-.confirmation__link {
+  color: var(--text-secondary)
 }
 
 /* footer */

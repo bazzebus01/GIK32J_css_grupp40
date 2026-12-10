@@ -9,7 +9,7 @@ const action = {
         for(const Id of button.dataset.requiredFields.split(',')) {
             const inputField = document.getElementById(Id.trim());
             if (inputField.value.trim() === '') {
-                formContent.textContent = 'Vänligen fyll i alla fält innan du skickar in formuläret.';
+                formContent.textContent = 'Vänligen fyll i alla fält innan du skickar ditt meddelande.';
                 console.log("Ett eller flera fält saknar innehåll, meddelande skickas till sidan")
                 event.preventDefault();
                 return;
@@ -17,7 +17,7 @@ const action = {
             
             //använder HTML 5 validering för att kolla om innehållet är korrekt, exempelvis epost.
             if(!inputField.checkValidity()) {
-                formContent.textContent = 'Vänligen fyll i en giltig epost-adress innan du skickar in formuläret.';
+                formContent.textContent = 'Vänligen fyll i en giltig epost-adress innan du skickar ditt meddelande.';
                 console.log("Ett eller flera fält har felaktigt innehåll, meddelande skickas till sidan");
                 event.preventDefault();
                 return;

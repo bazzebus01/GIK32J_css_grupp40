@@ -53,98 +53,111 @@
 
     <!--huvudinnehåll-->
     <main class="site-main">
-      <aside class="portrait">
+      <section class="about-preview">
+        <h2 class="about-preview__title">Om mig</h2>
+        <p class="about-preview__text">
+          Jag heter Mr Beast och är en passionerad webbutvecklare med erfarenhet
+          inom både front-end och back-end utveckling. Jag har arbetat med olika
+          projekt som har gett mig en bred kompetens inom programmering, design
+          och användarupplevelse. Min utbildning inkluderar kurser i
+          datavetenskap och webbutveckling, vilket har gett mig en solid grund
+          för att skapa effektiva och användarvänliga webbapplikationer. Jag är
+          alltid nyfiken på nya teknologier och strävar efter att förbättra mina
+          färdigheter genom kontinuerligt lärande och praktisk erfarenhet.
+        </p>
         <img
-          class="portrait__image"
+          class="portrait"
           src="photos/portrait.jpg"
           alt="Mr. Beast ser bestämd ut och kollar ovanför kameran i svart tjocktröja"
           width="250"
           height="333"
         />
-      </aside>
-
-      <!--senaste projekt-->
-      <section class="highlighted-project">
-        <h2 class="highlighted-project__title">Utvalt projekt</h2>
-        <h3 class="highlighted-project__subtitle">
-          Självhostad nätverksövervakning
-        </h3>
-        <p class="highlighted-project__role">
-          Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker,
-          Pi-hole, Tailscale, DNS/TCP-IP
-        </p>
-
-        <h3 class="highlighted-project__section-title">Översikt</h3>
-        <p
-          class="highlighted-project__text highlighted-project__text--description"
-        >
-          En självhostad infrastruktur för nätverksövervakning, lokal
-          DNS-filtrering och krypterad fjärråtkomst, driftsatt på en
-          enkortsdator i Linux-miljö. Lösningen filtrerar bort skadlig trafik,
-          telemetri och spårning på nätverksnivå för samtliga anslutna klienter.
-        </p>
-        <h3 class="highlighted-project__section-title">
-          Arkitektur & implementation
-        </h3>
-        <ul class="highlighted-project__list">
-          <li class="highlighted-project__item">
-            <strong class="highlighted-project__sub-cat">Containerisering:</strong> Tjänsterna körs isolerat via
-            Docker. För att undvika prestandaförluster och NAT-komplikationer
-            vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.
-          </li>
-          <li class="highlighted-project__item">
-            <strong class="highlighted-project__sub-cat">Krypterad fjärråtkomst:</strong> Integrerat med ett
-            WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker
-            åtkomst till det lokala nätverket och dess DNS-resolver externt,
-            utan att öppna portar i brandväggen mot det publika internet.
-          </li>
-          <li class="highlighted-project__item">
-            <strong class="highlighted-project__sub-cat">Trafikanalys:</strong> Konfigurerade lokala loggningssystem
-            för att visualisera förfrågningsmönster, blockfrekvens och
-            svarstider i realtid.
-          </li>
-        </ul>
-
-        <h3 class="highlighted-project__section-title">
-          Tekniska utmaningar & Resultat
-        </h3>
-        <p class="highlighted-project__text highlighted-project__text--outcome">
-          Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod
-          initialt DNS-läckor och routing-konflikter. Problemet löstes genom att
-          konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans
-          nätverksstack, vilket resulterade i minimal latens och noll exponerade
-          portar.
-        </p>
       </section>
 
-      <!--senaste utbildning-->
-      <section class="highlighted-education">
-        <h2 class="highlighted-education__title">Utvald Utbildning</h2>
-        <h3 class="highlighted-education__subtitle">
-          Civilingenjör i datateknik (Master of Science in Computer Science)
-        </h3>
-        <p class="highlighted-education__institution">
-          Kungliga Tekniska Högskolan (KTH) | 2015 – 2020
-        </p>
-        <ul class="highlighted-education__list">
-          <li class="highlighted-education__item">
-            <strong class="highlighted-education__sub-cat">Inriktning:</strong> Distribuerade system och
-            mjukvaruarkitektur.
-          </li>
-          <li class="highlighted-education__item">
-            <strong class="highlighted-education__sub-cat">Översikt:</strong> Femårig akademisk utbildning med fokus på
-            storskalig systemutveckling, algoritmteori, operativsystem och
-            nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med
-            praktisk konstruktion av feltoleranta och högpresterande
-            mjukvarusystem.
-          </li>
-          <li class="highlighted-education__item">
-            <strong class="highlighted-education__sub-cat">Examensarbete:</strong> Konsensusalgoritmer och
-            latensoptimering i distribuerade nyckel-värde-databaser – en
-            jämförande studie mellan Raft och Paxos under simulerade
-            nätverkspartitioneringar.
-          </li>
-        </ul>
+      <!-- Utvalt projekt-->
+      <section class="highlights">
+        <article class="highlights__project">
+          <h2 class="highlights__title">Utvalt projekt</h2>
+          <h3 class="highlights__subtitle">Självhostad nätverksövervakning</h3>
+          <p class="highlights__role">
+            Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker,
+            Pi-hole, Tailscale, DNS/TCP-IP
+          </p>
+
+          <h3 class="highlights__section-title">Översikt</h3>
+          <p class="highlights__text highlights__text--description">
+            En självhostad infrastruktur för nätverksövervakning, lokal
+            DNS-filtrering och krypterad fjärråtkomst, driftsatt på en
+            enkortsdator i Linux-miljö. Lösningen filtrerar bort skadlig trafik,
+            telemetri och spårning på nätverksnivå för samtliga anslutna
+            klienter.
+          </p>
+          <h3 class="highlights__section-title">Arkitektur & implementation</h3>
+          <ul class="highlights__list">
+            <li class="highlights__item">
+              <strong class="highlights__sub-cat">Containerisering:</strong>
+              Tjänsterna körs isolerat via Docker. För att undvika
+              prestandaförluster och NAT-komplikationer vid DNS-uppslagningar
+              konfigurerades containern i host-nätverksläge.
+            </li>
+            <li class="highlights__item">
+              <strong class="highlights__sub-cat"
+                >Krypterad fjärråtkomst:</strong
+              >
+              Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som
+              möjliggör säker åtkomst till det lokala nätverket och dess
+              DNS-resolver externt, utan att öppna portar i brandväggen mot det
+              publika internet.
+            </li>
+            <li class="highlights__item">
+              <strong class="highlights__sub-cat">Trafikanalys:</strong>
+              Konfigurerade lokala loggningssystem för att visualisera
+              förfrågningsmönster, blockfrekvens och svarstider i realtid.
+            </li>
+          </ul>
+
+          <h3 class="highlights__section-title">
+            Tekniska utmaningar & Resultat
+          </h3>
+          <p class="highlights__text highlights__text--outcome">
+            Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod
+            initialt DNS-läckor och routing-konflikter. Problemet löstes genom
+            att konfigurera Split-DNS och explicit styra trafikregler i
+            Linux-kärnans nätverksstack, vilket resulterade i minimal latens och
+            noll exponerade portar.
+          </p>
+        </article>
+
+        <!-- Utvald utbildning-->
+        <article class="highlights__education">
+          <h2 class="highlights__title">Utvald Utbildning</h2>
+          <h3 class="highlights__subtitle">
+            Civilingenjör i datateknik (Master of Science in Computer Science)
+          </h3>
+          <p class="highlights__institution">
+            Kungliga Tekniska Högskolan (KTH) | 2015 – 2020
+          </p>
+          <ul class="highlights__list">
+            <li class="highlights__item">
+              <strong class="highlights__sub-cat">Inriktning:</strong>
+              Distribuerade system och mjukvaruarkitektur.
+            </li>
+            <li class="highlights__item">
+              <strong class="highlights__sub-cat">Översikt:</strong>
+              Femårig akademisk utbildning med fokus på storskalig
+              systemutveckling, algoritmteori, operativsystem och
+              nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund
+              med praktisk konstruktion av feltoleranta och högpresterande
+              mjukvarusystem.
+            </li>
+            <li class="highlights__item">
+              <strong class="highlights__sub-cat">Examensarbete:</strong>
+              Konsensusalgoritmer och latensoptimering i distribuerade
+              nyckel-värde-databaser – en jämförande studie mellan Raft och
+              Paxos under simulerade nätverkspartitioneringar.
+            </li>
+          </ul>
+        </article>
       </section>
     </main>
 

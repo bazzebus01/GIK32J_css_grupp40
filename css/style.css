@@ -84,64 +84,76 @@ body {
 }
 
 /* Index */
-.portrait {
-  float: right;
-  text-align: center;
-  margin: 5rem;
+
+.about-preview {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: var(--bg-secondary);
+  padding: 2rem;
+  margin: 2rem;
+  box-shadow: 0px 4px 6px var(--border-accent);
 }
-.portrait__image {
+
+.about-preview__title {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+
+.about-preview__text {
+  color: var(--text-secondary);
+}
+
+.portrait {
+  display: block;
   border: 1px solid var(--border-accent);
   border-radius: 50%;
   max-width: 100%;
+  place-self: center;
 }
 
-.highlighted-project {
-  background-color: var(--bg-secondary);
-  padding: 2rem;
-  margin: 2rem;
-  box-shadow: 0px 4px 6px var(--border-accent);
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(43ch, 1fr));
+  max-width: 100%;
 }
-.highlighted-project__title {
+
+.highlights__project,
+.highlights__education {
+  background-color: var(--bg-secondary);
+  box-shadow: 0 4px 6px var(--border-accent);
+
+  max-width: 100%;
+
+  padding-left: 3rem;
+  padding-right: 3rem;
+  margin: 0;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.highlights__title {
   color: var(--accent);
   font-size: 1.5rem;
 }
-.highlighted-project__subtitle .highlighted-project__section-title {
-  color: var(--text-secondary);
-  font-size: 1.25rem;
-}
-.highlighted-project__role .highlighted-project__sub-cat {
+.highlights__subtitle,
+.highlights__section-title {
   color: var(--text-primary);
-}
-
-.highlighted-project__list {
-  color: var(--text-secondary);
-}
-
-.highlighted-education {
-  background-color: var(--bg-secondary);
-  padding: 2rem;
-  margin: 2rem;
-  box-shadow: 0px 4px 6px var(--border-accent);
-}
-.highlighted-education__title {
-  color: var(--accent);
-  font-size: 1.5rem;
-}
-.highlighted-education__subtitle,
-.highlighted-education__institution {
-  color: var(--text-secondary);
   font-size: 1.25rem;
 }
 
-.highlighted-education__sub-cat {
+.highlights__role,
+.highlights__institution,
+.highlights__list,
+.highlights__text {
+  color: var(--text-secondary);
+}
+
+.highlights__sub-cat {
   color: var(--text-primary);
 }
 
-.highlighted-education__list {
-  color: var(--text-secondary);
-}
-.highlighted-education__item {
-  margin-bottom: 1rem;
+.highlights__item {
+  padding: 0.25rem;
 }
 
 /* About Me */
@@ -158,7 +170,7 @@ body {
 }
 
 .about-me__text {
-  color: var(--text-primary);
+  color: var(--text-secondary);
 }
 
 .portrait-fig {
@@ -205,6 +217,10 @@ body {
 }
 .education__detail {
   padding: 0.5rem;
+  color: var(--text-secondary);
+}
+.education__sub-cat {
+  color: var(--text-primary);
 }
 
 /*competencies*/
@@ -389,20 +405,53 @@ body {
 .site-footer__disclaimer {
 }
 
+/* Media query för stora skärmar */
 @media (min-width: 750px) {
   .main-nav__list {
     flex-direction: row;
   }
+  .about-preview {
+    grid-template-columns: 1fr 1fr;
+    width: 160ch;
+    margin: 0 auto;
+  }
+  .about-preview__title {
+    grid-column: 1;
+    align-self: end;
+    text-align: center;
+  }
+  .about-preview__text {
+    grid-column: 1;
+  }
+
+  .portrait {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .highlights {
+    grid-template-columns: repeat(auto-fit, minmax(74ch, 1fr));
+    max-width: 80%;
+    margin: auto;
+  }
+
+  .highlights__education,
+  .highlights__project {
+    width: 65ch;
+    margin: auto;
+    margin-top: 2rem;
+    padding: 2rem;
+  }
+
   .about-me {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    max-width: 160ch;
+    margin: 0 auto;
   }
-  .about-me__title {
-    grid-column: 1;
-  }
-  .about-me__subtitle {
-    grid-column: 1;
-  }
+
+  .about-me__title,
+  .about-me__subtitle,
   .about-me__text {
     grid-column: 1;
   }
@@ -410,6 +459,7 @@ body {
   .portrait-fig {
     grid-column: 2;
     grid-row: 2 / span 3;
+    padding-top: 2rem;
   }
 
   .education {

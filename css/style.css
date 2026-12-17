@@ -196,16 +196,25 @@ body {
 /* Education */
 .education {
   display: grid;
-  grid-template-columns: 1fr;
-  background-color: var(--bg-primary);
-  gap: 1.5rem;
-  padding-inline: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(43ch, 1fr));
+  max-width: 80%;
+  margin: auto;
+  padding: 0;
+  gap: 3rem;
 }
 .education__item {
   background-color: var(--bg-secondary);
-  padding: 2rem;
-  list-style: none;
   box-shadow: 0px 4px 6px var(--border-accent);
+
+  max-width: 65ch;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  margin: 0 auto;
+  margin-top: 2rem;
+  text-align: center;
+
+
+  list-style: none;
 }
 .education__title {
   color: var(--accent);
@@ -627,22 +636,23 @@ body {
     text-align: center;
   }
 
+
+  
+/* Education */
+.education {
+  max-width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
+}
   .education__item {
   background-color: var(--bg-secondary);
   padding: 1rem;
   margin: 0;
   list-style: none;
   box-shadow: 0px 4px 6px var(--border-accent);
-}
-
-/* Education */
-.education {
-  padding-inline: 0;
-}
-
-.projects {
-  grid-template-columns: repeat(auto-fit, minmax(20ch, 1fr));
   
+}
+.projects {
+  grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
 }
 
 .about-me {

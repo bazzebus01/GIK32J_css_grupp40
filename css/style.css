@@ -117,6 +117,8 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(43ch, 1fr));
   max-width: 100%;
+
+
 }
 
 .highlights__project,
@@ -599,4 +601,68 @@ body {
     /* hide visually while keeping accessible if desired */
     display: none;
   }
+
+  .about-preview {
+  padding: 1rem;
+  margin: 0.5rem;
+  }
+
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20ch, 1fr));
+    max-width: 100%;
+
+  }
+  .highlights__project,
+  .highlights__education {
+    background-color: var(--bg-secondary);
+    box-shadow: 0 4px 6px var(--border-accent);
+
+    max-width: 100%;
+
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin: 0.5rem;
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .education__item {
+  background-color: var(--bg-secondary);
+  padding: 1rem;
+  margin: 0;
+  list-style: none;
+  box-shadow: 0px 4px 6px var(--border-accent);
+}
+
+/* Education */
+.education {
+  padding-inline: 0;
+}
+
+.projects {
+  grid-template-columns: repeat(auto-fit, minmax(20ch, 1fr));
+  
+}
+
+.about-me {
+  padding: 1rem;
+  margin: 0;
+}
+
+.contact-form {
+  padding: 0;
+}
+
+.contact-form_text-box {
+  width: 300px;
+  height: 150px;
+  padding: 20px;
+}
+
+.contact-form__feedback{
+  max-width: 75%;
+  margin: 0 auto;
+  padding-bottom: 1rem;
+}
 }

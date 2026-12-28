@@ -322,7 +322,7 @@ body {
 /*contact form*/
 .contact-form {
   display: grid;
-  grid-template-columns: reveal(auto-fit, minmax(1fr, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
   background-color: var(--bg-secondary);
   padding: 2rem;
 

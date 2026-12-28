@@ -9,7 +9,7 @@
   --text-primary: #f1f5f9;
   --text-secondary: #94a3b8;
 
-  --accent: #6D6FF3;
+  --accent: #6d6ff3;
   --accent-hover: #93a3b8;
 
   --button-hover: rgba(255, 255, 255, 0.2);
@@ -76,9 +76,6 @@ body {
 .site-main {
   margin-bottom: 2rem;
   margin-top: 2rem;
-
-  margin-bottom: 2rem;
-  margin-top: 2rem;
 }
 .site-main__title {
   text-align: center;
@@ -117,8 +114,6 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(43ch, 1fr));
   max-width: 100%;
-
-
 }
 
 .highlights__project,
@@ -213,7 +208,6 @@ body {
   margin-top: 2rem;
   text-align: center;
 
-
   list-style: none;
 }
 .education__title {
@@ -264,20 +258,18 @@ body {
   box-shadow: 0 4px 6px var(--border-accent);
 }
 
-
-
 .competencies__context {
   color: var(--text-primary);
   font-size: 1.5rem;
 }
 
-.competencies__table-header { 
+.competencies__table-header {
 }
 
 .competencies__row {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
-  
+
   padding-bottom: 0.5rem;
   padding-top: 2rem;
   text-align: center;
@@ -308,13 +300,13 @@ body {
   padding-right: 1rem;
 }
 
-.competencies__text{
+.competencies__text {
   padding-bottom: 1rem;
   padding-left: 1.5rem;
 
   text-align: center;
 }
-.competencies__column-title{
+.competencies__column-title {
   padding-top: 1rem;
   padding-bottom: 1rem;
 }
@@ -355,7 +347,7 @@ body {
   box-shadow: 0 0 5px var(--accent);
 }
 
-.contact-form__text-box:focus::placeholder{
+.contact-form__text-box:focus::placeholder {
   color: transparent;
   transition: color 0.15s ease-in-out;
 }
@@ -437,7 +429,7 @@ body {
 
 /*confirmation text (PHP)*/
 .confirmation {
-  background-color:var(--bg-secondary);
+  background-color: var(--bg-secondary);
   max-width: 65ch;
   margin: 0 auto;
   box-shadow: 0 4px 6px var(--border-accent);
@@ -445,10 +437,10 @@ body {
   text-align: center;
 }
 .confirmation__subtitle {
-  color: var(--accent)
+  color: var(--accent);
 }
 .confirmation__text {
-  color: var(--text-secondary)
+  color: var(--text-secondary);
 }
 
 /* footer */
@@ -522,7 +514,7 @@ body {
 
   .highlights__education,
   .highlights__project {
-    width: 65ch;
+    max-width: 65ch;
     margin: auto;
     margin-top: 2rem;
     padding: 2rem;
@@ -553,17 +545,15 @@ body {
 
   .projects {
     grid-template-columns: repeat(auto-fit, minmax(74ch, 1fr));
-
     max-width: 80%;
     margin: auto;
   }
   .projects__item {
-    width: 65ch;
+    max-width: 65ch;
     margin: auto;
     margin-top: 2rem;
     padding: 2rem;
   }
-
 
   .competencies__overview {
     max-width: 95ch;
@@ -578,21 +568,19 @@ body {
     padding-right: 1.5rem;
   }
 
-  .competencies__text{
+  .competencies__text {
     padding-bottom: 1rem;
     padding-left: 1.5rem;
 
     text-align: center;
   }
-  .competencies__column-title{
+  .competencies__column-title {
     padding-top: 1rem;
     padding-bottom: 1rem;
   }
 }
 
-
 @media (max-width: 450px) {
-
   .competencies__overview,
   .competencies__table-body,
   .competencies__row,
@@ -601,7 +589,7 @@ body {
     display: block;
     max-width: 100%;
   }
-  
+
   .competencies__context {
     display: none;
   }
@@ -612,15 +600,14 @@ body {
   }
 
   .about-preview {
-  padding: 1rem;
-  margin: 0.5rem;
+    padding: 1rem;
+    margin: 0.5rem;
   }
 
   .highlights {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
     max-width: 100%;
-
   }
   .highlights__project,
   .highlights__education {
@@ -636,43 +623,40 @@ body {
     text-align: center;
   }
 
-
-  
-/* Education */
-.education {
-  max-width: 100%;
-  grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
-}
+  /* Education */
+  .education {
+    max-width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
+  }
   .education__item {
-  background-color: var(--bg-secondary);
-  padding: 1rem;
-  margin: 0;
-  list-style: none;
-  box-shadow: 0px 4px 6px var(--border-accent);
-  
-}
-.projects {
-  grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
-}
+    background-color: var(--bg-secondary);
+    padding: 1rem;
+    margin: 0;
+    list-style: none;
+    box-shadow: 0px 4px 6px var(--border-accent);
+  }
+  .projects {
+    grid-template-columns: repeat(auto-fit, minmax(25ch, 1fr));
+  }
 
-.about-me {
-  padding: 1rem;
-  margin: 0;
-}
+  .about-me {
+    padding: 1rem;
+    margin: 0;
+  }
 
-.contact-form {
-  padding: 0;
-}
+  .contact-form {
+    padding: 0;
+  }
 
-.contact-form_text-box {
-  width: 300px;
-  height: 150px;
-  padding: 20px;
-}
+  .contact-form_text-box {
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+  }
 
-.contact-form__feedback{
-  max-width: 75%;
-  margin: 0 auto;
-  padding-bottom: 1rem;
-}
+  .contact-form__feedback {
+    max-width: 75%;
+    margin: 0 auto;
+    padding-bottom: 1rem;
+  }
 }

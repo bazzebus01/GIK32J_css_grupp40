@@ -197,22 +197,21 @@ body {
 .education {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(43ch, 1fr));
-  max-width: 80%;
-  margin: auto;
+
+  max-width: 100%;
   padding: 0;
-  gap: 3rem;
 }
 .education__item {
   background-color: var(--bg-secondary);
   box-shadow: 0px 4px 6px var(--border-accent);
 
   max-width: 65ch;
+
   padding-left: 3rem;
   padding-right: 3rem;
   margin: 0 auto;
   margin-top: 2rem;
   text-align: center;
-
 
   list-style: none;
 }
@@ -495,6 +494,10 @@ body {
   .main-nav__list {
     flex-direction: row;
   }
+  
+  .main-nav__item {
+    padding: 0;
+  }
   .about-preview {
     grid-template-columns: 1fr 1fr;
     max-width: 160ch;
@@ -548,8 +551,18 @@ body {
   }
 
   .education {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(74ch, 1fr));
+    margin: auto;
+    max-width: 80%;
   }
+  
+  .education__item {
+    width: 65ch;
+    margin: auto;
+    margin-top: 2rem;
+    padding: 2rem;
+  }
+  
 
   .projects {
     grid-template-columns: repeat(auto-fit, minmax(74ch, 1fr));

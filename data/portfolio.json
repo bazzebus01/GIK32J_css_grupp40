@@ -1,0 +1,137 @@
+{
+  "featured": {
+    "education": "computer-science-kth",
+    "project": "self-hosted-network-monitoring"
+  },
+  "education": [
+    {
+      "id": "computer-science-kth",
+      "title": "Civilingenjör i datateknik (Master of Science in Computer Science)",
+      "institution": "Kungliga Tekniska Högskolan (KTH) | 2015 – 2020",
+      "details": [
+        {
+          "label": "Inriktning",
+          "text": "Distribuerade system och mjukvaruarkitektur."
+        },
+        {
+          "label": "Översikt",
+          "text": "Femårig akademisk utbildning med fokus på storskalig systemutveckling, algoritmteori, operativsystem och nätverkssäkerhet. Utbildningen kombinerar djup matematisk grund med praktisk konstruktion av feltoleranta och högpresterande mjukvarusystem."
+        },
+        {
+          "label": "Examensarbete",
+          "text": "Konsensusalgoritmer och latensoptimering i distribuerade nyckel-värde-databaser – en jämförande studie mellan Raft och Paxos under simulerade nätverkspartitioneringar."
+        }
+      ]
+    },
+    {
+      "id": "eth-zurich-exchange",
+      "title": "Utbytestermin: Datorsäkerhet och kryptografi",
+      "institution": "ETH Zürich (Eidgenössische Technische Hochschule) | Höstterminen 2018",
+      "details": [
+        {
+          "label": "Inriktning",
+          "text": "Informationssäkerhet och tillämpad kryptografi."
+        },
+        {
+          "label": "Översikt",
+          "text": "Avancerade kurser på masternivå i säker protokollkonstruktion, sårbarhetsanalys i binärkod samt asymmetrisk kryptering. Inkluderade praktiska laborationer i formell verifiering av säkerhetsprotokoll och mitigeringsstrategier mot sidokanalattacker."
+        }
+      ]
+    },
+    {
+      "id": "aws-solutions-architect",
+      "title": "AWS Certified Solutions Architect – Associate",
+      "institution": "Amazon Web Services | Certifierad 2022",
+      "details": [
+        {
+          "label": "Inriktning",
+          "text": "Molnarkitektur och infrastruktur som kod (IaC)."
+        },
+        {
+          "label": "Översikt",
+          "text": "Branschcertifiering som validerar förmågan att designa, driftsätta och skala säkra och kostnadseffektiva applikationer i molnmiljö. Omfattar IAM-behörighetsmodeller, VPC-nätverkstopologi, containerorkestrering samt automatiserad disaster recovery."
+        }
+      ]
+    },
+    {
+      "id": "systems-programming-rust-cpp",
+      "title": "Avancerad systemprogrammering i Rust och C++",
+      "institution": "Fristående yrkesutbildning / Vidareutbildning | 2024",
+      "details": [
+        {
+          "label": "Inriktning",
+          "text": "Minnessäkerhet och lågnivåoptimering."
+        },
+        {
+          "label": "Översikt",
+          "text": "Fördjupning i modern systemprogrammering med fokus på minneshantering utan skräpsamlare (garbage collection), samtidighet (concurrency), lock-free datastrukturer samt kompilatoroptimeringar för prestandakritiska applikationer."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "self-hosted-network-monitoring",
+      "title": "Självhostad nätverksövervakning",
+      "role": "Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP",
+      "overview": "En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.",
+      "architecture": [
+        {
+          "label": "Containerisering",
+          "text": "Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge."
+        },
+        {
+          "label": "Krypterad fjärråtkomst",
+          "text": "Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, utan att öppna portar i brandväggen mot det publika internet."
+        },
+        {
+          "label": "Trafikanalys",
+          "text": "Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid."
+        }
+      ],
+      "outcome": "Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. Problemet löstes genom att konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans nätverksstack, vilket resulterade i minimal latens och noll exponerade portar."
+    },
+    {
+      "id": "client-side-game-modification",
+      "title": "Klientsidig spelmodifiering",
+      "role": "Roll: Mjukvaruutvecklare | Tech Stack: Java, Fabric API, Mixins, Gradle, Git",
+      "overview": "En modifikation för en Java-baserad spelmotor som utökar befintliga datakomponenter, anpassar användargränssnittet och optimerar klientens renderingsflöde. Projektet modifierar spelets exekvering under körning utan att ändra den ursprungliga källkoden.",
+      "architecture": [
+        {
+          "label": "Bytecode-injektion",
+          "text": "Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop."
+        },
+        {
+          "label": "Designmönster",
+          "text": "Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt."
+        },
+        {
+          "label": "Datakomponenter",
+          "text": "Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering."
+        }
+      ],
+      "outcome": "Klientsidiga modifikationer riskerar att skapa flaskhalsar i huvudtråden och sänka bildfrekvensen (FPS). Genom att avlasta tunga beräkningar till asynkrona trådar och cacha frekvent lästa datastrukturer bibehölls stabil frametime även i beräkningstunga scenarier."
+    },
+    {
+      "id": "automated-test-framework",
+      "title": "Automatiserat testramverk",
+      "role": "Roll: QA-ingenjör & Testautomatiserare | Tech Stack: C#, Playwright, xUnit, GitHub Actions",
+      "overview": "Ett skalbart ramverk för automatiserad end-to-end-testning (E2E) och API-verifiering av responsiva webbapplikationer. Testsviten säkerställer att kritiska användarflöden och layouter fungerar konsekvent över olika webbläsarmotorer och skärmupplösningar.",
+      "architecture": [
+        {
+          "label": "Page Object Model",
+          "text": "Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen."
+        },
+        {
+          "label": "Cross-viewport-testing",
+          "text": "Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation."
+        },
+        {
+          "label": "CI/CD-integration",
+          "text": "Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar."
+        }
+      ],
+      "outcome": "Asynkrona nätverksanrop i moderna webbappar orsakade initialt instabila tester (flaky tests). Genom att ersätta statiska fördröjningar med händelsedrivna väntemekanismer och nätverksintercepting uppnåddes en deterministisk exekvering med hög tillförlitlighet."
+    }
+  ]
+}

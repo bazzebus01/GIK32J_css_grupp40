@@ -9,6 +9,7 @@
         <link rel="icon" type="image/x-icon" href="../photos/favicon.ico">
         <script src="../js/script.js" defer></script>
         <script src="../javaScript/view.js" defer></script>
+        <script src="../javaScript/portfolio.js" defer></script>
     </head>
     <body>
         <!--bild som header(?), css.-->
@@ -31,73 +32,8 @@
 
         <!--huvudinnehåll-->
         <main class="site-main">
-            <section class="projects" aria-labelledby="projects-heading">
+            <section class="projects" aria-labelledby="projects-heading" data-portfolio-content="projects">
                 <h2 class="projects__heading" id="projects-heading">mina personliga projekt och arbets projekt</h2>
-                <!--självhostad nätverksövervakning-->
-                <section class="projects__item">
-                    <h3 class="projects__title">Självhostad nätverksövervakning</h3>
-                    <p class="projects__role">Roll: Nätverks- & Systemadministratör | Tech Stack: Linux, Docker, Pi-hole, Tailscale, DNS/TCP-IP</p>
-
-                    <h4 class="projects__section-context">Översikt</h4>
-                        <p class="projects__text projects__text--description">En självhostad infrastruktur för nätverksövervakning, lokal DNS-filtrering och krypterad fjärråtkomst, driftsatt på en enkortsdator i Linux-miljö. 
-                            Lösningen filtrerar bort skadlig trafik, telemetri och spårning på nätverksnivå för samtliga anslutna klienter.</p>
-                    <h4 class="projects__section-title">Arkitektur & implementation</h4>
-                        <ul class="projects__list">
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Containerisering:</strong> Tjänsterna körs isolerat via Docker. För att undvika prestandaförluster och NAT-komplikationer vid DNS-uppslagningar konfigurerades containern i host-nätverksläge.
-                            
-                            </li>
-
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Krypterad fjärråtkomst:</strong> Integrerat med ett WireGuard-baserat mesh-nätverk (Tailscale) som möjliggör säker åtkomst till det lokala nätverket och dess DNS-resolver externt, 
-                                utan att öppna portar i brandväggen mot det publika internet.</li>
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Trafikanalys:</strong> Konfigurerade lokala loggningssystem för att visualisera förfrågningsmönster, blockfrekvens och svarstider i realtid.</li>
-                        </ul>
-
-                    <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
-                        <p class="projects__text projects__text--outcome">Vid konfiguration av lokal DNS i kombination med VPN-tunnlar uppstod initialt DNS-läckor och routing-konflikter. 
-                            Problemet löstes genom att konfigurera Split-DNS och explicit styra trafikregler i Linux-kärnans nätverksstack, vilket resulterade i minimal latens och noll exponerade portar.</p>
-                </section>
-
-                <!--Klientsidig spelmodifiering-->
-                <section class="projects__item">
-                    <h3 class="projects__title">Klientsidig spelmodifiering</h3>
-                    <p class="projects__role">Roll: Mjukvaruutvecklare | Tech Stack: Java, Fabric API, Mixins, Gradle, Git</p>
-
-
-                    <h4 class="projects__section-title">Översikt</h4>
-                        <p class="projects__text projects__text--description">En modifikation för en Java-baserad spelmotor som utökar befintliga datakomponenter, anpassar användargränssnittet och optimerar klientens renderingsflöde. 
-                            Projektet modifierar spelets exekvering under körning utan att ändra den ursprungliga källkoden.</p>
-                    <h4 class="projects__section-title">Arkitektur & implementation</h4>
-                        <ul class="projects__list">
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Bytecode-injektion:</strong> Använder Mixin-ramverket för att injicera kod direkt i kompilerade Java-klasser vid laddningstillfället, vilket möjliggör kirurgiska ingrepp i spelets huvudloop.</li>
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Designmönster:</strong> Arkitekturen bygger på Observer- och Decorator-mönstren för att prenumerera på interna spelhändelser och dynamiskt utöka funktionaliteten hos existerande entitetsobjekt.</li>
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Datakomponenter:</strong> Utnyttjar spelets egna datakomponentsystem för att lagra och synkronisera anpassad metadata med minimal minnesallokering.</li>
-                        </ul>
-
-                    <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
-                        <p class="projects__text projects__text--outcome">Klientsidiga modifikationer riskerar att skapa flaskhalsar i huvudtråden och sänka bildfrekvensen (FPS). 
-                            Genom att avlasta tunga beräkningar till asynkrona trådar och cacha frekvent lästa datastrukturer bibehölls stabil frametime även i beräkningstunga scenarier.</p>
-                </section>
-
-                                <!--Automatiserat testramverk-->
-                <section class="projects__item">
-                    <h3 class="projects__title">Automatiserat testramverk</h3>
-                    <p class="projects__role">Roll: QA-ingenjör & Testautomatiserare | Tech Stack: C#, Playwright, xUnit, GitHub Actions</p>
-
-
-                    <h4 class="projects__section-context">Översikt</h4>
-                        <p class="projects__text projects__text--description">Ett skalbart ramverk för automatiserad end-to-end-testning (E2E) och API-verifiering av responsiva webbapplikationer. 
-                            Testsviten säkerställer att kritiska användarflöden och layouter fungerar konsekvent över olika webbläsarmotorer och skärmupplösningar.</p>
-                    <h4 class="projects__section-title">Arkitektur & implementation</h4>
-                        <ul class="projects__list">
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Page Object Model:</strong> Strikt separation mellan testlogik och DOM-selektorer genom objektorienterade sidklasser. Om gränssnittet ändras krävs uppdateringar endast på ett ställe i kodbasen.</li>
-                            <li class="projects__list-item"><strong class="projects__sub-cat">Cross-viewport-testing:</strong> Parametriserade tester som automatiskt exekverar samma flöden mot fördefinierade brytpunkter (mobil, surfplatta, desktop) för att fånga överlappande element eller trasig navigation.</li>
-                            <li class="projects__list-item"><strong class="projects__sub-cat">CI/CD-integration:</strong> Konfigurerat i GitHub Actions för att triggas automatiskt vid varje pull request, komplett med generering av felrapporter, skärmdumpar och trace-filer vid misslyckade körningar.</li>
-                        </ul>
-
-                    <h4 class="projects__section-title">Tekniska utmaningar & Resultat</h4>
-                        <p class="projects__text projects__text--outcome">Asynkrona nätverksanrop i moderna webbappar orsakade initialt instabila tester (flaky tests). 
-                            Genom att ersätta statiska fördröjningar med händelsedrivna väntemekanismer och nätverksintercepting uppnåddes en deterministisk exekvering med hög tillförlitlighet.</p>
-                </section>
             </section>
         </main>
 

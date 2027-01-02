@@ -7,7 +7,7 @@ const btn = document.querySelector(".site-header__theme-toggler");
 const getTheme = () => {
   const saved = localStorage.getItem(KEY);
   if (saved === "light" || saved === "dark") return saved;
-  return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; //kontrollerar systemets färgtema och returnerar "dark" eller "light" baserat på det.
 };
 
 //sets the theme on the root element and updates the button's aria-pressed attribute.

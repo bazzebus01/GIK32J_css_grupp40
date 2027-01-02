@@ -1,4 +1,4 @@
-:root {
+:root[data-theme="dark"] {
   --bg-primary: #0a0c10;
   --bg-secondary: #12151c;
   --bg-hover: #1c1f28;
@@ -15,6 +15,23 @@
   --button-hover: rgba(255, 255, 255, 0.2);
 }
 
+:root[data-theme="light"] {
+  --bg-primary: #f4f2ee;
+  --bg-secondary: #fcfbf9;
+  --bg-hover: #eae6df;
+
+  --border-subtle: rgba(28, 25, 23, 0.14);
+  --border-accent: rgba(67, 56, 202, 0.42);
+
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+
+  --accent: #4338ca;
+  --accent-hover: #3730a3;
+
+  --button-hover: rgba(28, 25, 23, 0.08);
+}
+
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
@@ -25,12 +42,29 @@ body {
 
 /* Header */
 .site-header {
+  display: grid;
+  grid-template-columns: 1fr;
   background-color: var(--bg-secondary);
 }
 .site-header__banner-title {
   padding-top: 1rem;
   font-size: 2.5rem;
   text-align: center;
+}
+
+.site-header__theme-toggler {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 0.125rem solid var(--border-accent);
+  padding: 0.5rem;
+  margin: 0;
+  place-self: center;
+}
+.site-header__theme-toggler:hover{
+  background-color: var(--button-hover);
+  color: var(--accent-hover);
+  box-shadow: 0 0 5px var(--accent);
+  transition: all 0.1s ease-in-out;
 }
 
 .main-nav {

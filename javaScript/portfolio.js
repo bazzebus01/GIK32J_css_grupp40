@@ -93,7 +93,7 @@ const renderProject = (project, target, featured = false) => {
   );
 
 
-
+//skapar en lista av de arkitekturdetaljer som finns i projektet och lägger till dem i data-portfolio-content="projects".
   const architectureList = createElement(
     "ul",
     featured ? "highlights__list" : "projects__list"
@@ -124,6 +124,13 @@ const renderProject = (project, target, featured = false) => {
 //läser innehållet från JSON filen och renderar det i de element som har data-portfolio-content attributet. 
 // Om det uppstår ett fel vid hämtningen av data, ersätts innehållet med ett felmeddelande.
 const renderContent = (data) => {
+
+  //funktion som väljer ett slumpmässigt objekt från en lista, om listan är tom kastas ett felmeddelande.
+  const pickRandom = (items) => {
+        if (items.length === 0) throw new Error("Cannot select from an empty list.");
+        return items[Math.floor(Math.random() * items.length)];
+      };
+
   contentTargets.forEach((target) => {
     const contentType = target.dataset.portfolioContent;
     if (contentType === "education") {
@@ -135,15 +142,14 @@ const renderContent = (data) => {
         target.append(card);
       });
     } else if (contentType === "featured-education") {
-      const education = data.education.find(
-        ({ id }) => id === data.featured.education
-      );
+      //väljer en slumpmässig utbildning från data.education
+      const education = pickRandom(data.education);
       if (!education) throw new Error("Featured education entry was not found.");
       renderEducation([education], target, true);
+
     } else if (contentType === "featured-project") {
-      const project = data.projects.find(
-        ({ id }) => id === data.featured.project
-      );
+      //väljer ett slumpmässigt projekt från data.projects
+      const project = pickRandom(data.projects);
       if (!project) throw new Error("Featured project entry was not found.");
       renderProject(project, target, true);
     }
